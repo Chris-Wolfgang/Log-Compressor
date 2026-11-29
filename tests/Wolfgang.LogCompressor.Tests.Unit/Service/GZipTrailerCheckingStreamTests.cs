@@ -171,4 +171,78 @@ public sealed class GZipTrailerCheckingStreamTests
     {
         Assert.Throws<ArgumentNullException>(() => new GZipTrailerCheckingStream(null!));
     }
+
+
+
+    [Fact]
+    public void Constructor_when_archiveNull_expected_paramNameArchive()
+    {
+        // Kills the #303 Statement survivor on ThrowIfNull: GZipStream would
+        // also throw, but for its own parameter name.
+        var ex = Assert.Throws<ArgumentNullException>(() => new GZipTrailerCheckingStream(null!));
+
+        Assert.Equal("archive", ex.ParamName);
+    }
+
+
+
+    [Fact]
+    public void Read_when_archiveSmallerThanMinimalMember_expected_tooSmallMessage()
+    {
+        // Kills the #303 Statement and String survivors on the size guard: without
+        // the guard the 12-byte archive still fails, but on the trailer compare.
+        byte[] archive = [0x1F, 0x8B, 0x08, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0xFF, 0x03, 0x00];
+        using var sut = new GZipTrailerCheckingStream(new MemoryStream(archive));
+
+        var ex = Assert.Throws<InvalidDataException>(() => sut.Read(new byte[16], 0, 16));
+
+        Assert.Contains("too small", ex.Message, StringComparison.Ordinal);
+    }
+
+
+
+    [Fact]
+    public void Read_when_archiveExactlyMinimalMemberLength_expected_trailerCheckedNotTooSmall()
+    {
+        // A header, an empty deflate block and 6 of the 8 trailer bytes: GZipStream
+        // sees no complete trailer and returns no data without error. 18 bytes is
+        // long enough to read a trailer from, so the trailer is compared, and the
+        // last 8 bytes give a wrong CRC-32 (3) with a matching length (0).
+        // Kills the #303 survivors in CheckTrailer: Equality (< -> <=), Logical
+        // (|| -> &&; GZipStream itself rejects a whole trailer whose CRC is wrong,
+        // so only this path reaches a CRC-only mismatch) and the String on the
+        // mismatch message.
+        byte[] archive = [0x1F, 0x8B, 0x08, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0xFF, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00];
+        using var sut = new GZipTrailerCheckingStream(new MemoryStream(archive));
+
+        var ex = Assert.Throws<InvalidDataException>(() => sut.Read(new byte[16], 0, 16));
+
+        Assert.Contains("Gzip trailer", ex.Message, StringComparison.Ordinal);
+    }
+
+
+
+    [Fact]
+    public void Dispose_when_called_expected_archiveLeftOpen()
+    {
+        // Kills the #303 Boolean survivor on leaveOpen.
+        var source = new MemoryStream(GZip(Data));
+        var sut = new GZipTrailerCheckingStream(source);
+
+        sut.Dispose();
+
+        Assert.True(source.CanRead);
+    }
+
+
+
+    [Fact]
+    public void Read_when_disposed_expected_objectDisposedException()
+    {
+        // Kills the #303 Statement survivor that drops the GZipStream dispose.
+        var sut = new GZipTrailerCheckingStream(new MemoryStream(GZip(Data)));
+        sut.Dispose();
+
+        Assert.Throws<ObjectDisposedException>(() => sut.Read(new byte[16], 0, 16));
+    }
 }

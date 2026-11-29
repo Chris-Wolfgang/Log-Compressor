@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795900750154,
+  "lastUpdate": 1795919774282,
   "repoUrl": "https://github.com/Chris-Wolfgang/Log-Compressor",
   "entries": {
     "BenchmarkDotNet": [
@@ -12780,6 +12780,426 @@ window.BENCHMARK_DATA = {
             "value": 3586675.8958333335,
             "unit": "ns",
             "range": "± 83298.35694825905"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com",
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "affcedd67ce5bbacc433ca79066efb9b62f42912",
+          "message": "fix: check the gzip trailer when decompressing .gz and .tar.gz (#466) (#467)\n\n* fix: check the gzip trailer when decompressing .gz and .tar.gz (#466)\n\nGZipStream returns a truncated archive's partial data without error, so\ndecompress restored a shorter file, reported success and deleted the\narchive. A new GZipTrailerCheckingStream compares the CRC-32 and length in\nthe trailer when the data ends and throws InvalidDataException on a\nmismatch; tar extraction now reads to the end of the compressed stream so\nthe check also runs for .tar.gz.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* test: drop the redundant LZ4Stream qualifier in the #448 tests\n\nInspectCode reported RedundantNameQualifier twice in\nLz4CompressionStrategyTests (added by #462); the file already imports\nK4os.Compression.LZ4.Streams.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* test: assert the small-archive throw without a Record.Exception closure\n\nInspectCode reported AccessToDisposedClosure on the Record.Exception lambda\nin GZipTrailerCheckingStreamTests (added by #467); Assert.Throws runs the\nlambda immediately and is annotated as such.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-11-28T21:18:26-05:00",
+          "tree_id": "c9c064bb5a1b1145e5c279cebc796895025d01d2",
+          "url": "https://github.com/Chris-Wolfgang/Log-Compressor/commit/affcedd67ce5bbacc433ca79066efb9b62f42912"
+        },
+        "date": 1795919771022,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"brotli\", Level: \"fastest\")",
+            "value": 642226.5345052084,
+            "unit": "ns",
+            "range": "± 3770.71765629817"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"brotli\", Level: \"fastest\")",
+            "value": 6542333.666666667,
+            "unit": "ns",
+            "range": "± 18044.15047742749"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"brotli\", Level: \"optimal\")",
+            "value": 10425387.140625,
+            "unit": "ns",
+            "range": "± 61914.79306750167"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"brotli\", Level: \"optimal\")",
+            "value": 103607638.39999999,
+            "unit": "ns",
+            "range": "± 388449.625017815"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"brotli\", Level: \"smallest\")",
+            "value": 156998293.7777778,
+            "unit": "ns",
+            "range": "± 1399712.7104179657"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"brotli\", Level: \"smallest\")",
+            "value": 1742980516,
+            "unit": "ns",
+            "range": "± 1901062.315844223"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"gz\", Level: \"fastest\")",
+            "value": 1540416.6204427083,
+            "unit": "ns",
+            "range": "± 13784.673329201609"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"gz\", Level: \"fastest\")",
+            "value": 15481909.640625,
+            "unit": "ns",
+            "range": "± 138479.1144347755"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"gz\", Level: \"optimal\")",
+            "value": 1962550.2265625,
+            "unit": "ns",
+            "range": "± 13296.506909879407"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"gz\", Level: \"optimal\")",
+            "value": 19286368.21875,
+            "unit": "ns",
+            "range": "± 73899.6060462108"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"gz\", Level: \"smallest\")",
+            "value": 13019467.447916666,
+            "unit": "ns",
+            "range": "± 194087.63152898068"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"gz\", Level: \"smallest\")",
+            "value": 133768779.5,
+            "unit": "ns",
+            "range": "± 116684.79660687377"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"lz4\", Level: \"fastest\")",
+            "value": 2697893.8098958335,
+            "unit": "ns",
+            "range": "± 14026.480031303206"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"lz4\", Level: \"fastest\")",
+            "value": 23459327.114583332,
+            "unit": "ns",
+            "range": "± 71027.41304526491"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"lz4\", Level: \"optimal\")",
+            "value": 192344019,
+            "unit": "ns",
+            "range": "± 618851.0196840593"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"lz4\", Level: \"optimal\")",
+            "value": 1936099324.3333333,
+            "unit": "ns",
+            "range": "± 3192349.7141958512"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"lz4\", Level: \"smallest\")",
+            "value": 255826704.83333334,
+            "unit": "ns",
+            "range": "± 5770356.235386649"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"lz4\", Level: \"smallest\")",
+            "value": 2553054903,
+            "unit": "ns",
+            "range": "± 1672890.8006788727"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"zip\", Level: \"fastest\")",
+            "value": 1654592.0110677083,
+            "unit": "ns",
+            "range": "± 7172.946016746509"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"zip\", Level: \"fastest\")",
+            "value": 17012477.083333332,
+            "unit": "ns",
+            "range": "± 102306.67083480483"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"zip\", Level: \"optimal\")",
+            "value": 2089057.9140625,
+            "unit": "ns",
+            "range": "± 12888.145048012542"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"zip\", Level: \"optimal\")",
+            "value": 21072782.447916668,
+            "unit": "ns",
+            "range": "± 93026.33032938097"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"zip\", Level: \"smallest\")",
+            "value": 13299241.328125,
+            "unit": "ns",
+            "range": "± 24481.078921463726"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"zip\", Level: \"smallest\")",
+            "value": 132970702.33333333,
+            "unit": "ns",
+            "range": "± 1239018.9942306506"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"zstd\", Level: \"fastest\")",
+            "value": 1599947.4908854167,
+            "unit": "ns",
+            "range": "± 61428.41104461589"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"zstd\", Level: \"fastest\")",
+            "value": 17253077.104166668,
+            "unit": "ns",
+            "range": "± 616147.780353784"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"zstd\", Level: \"optimal\")",
+            "value": 2425299.3255208335,
+            "unit": "ns",
+            "range": "± 5132.534298183167"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"zstd\", Level: \"optimal\")",
+            "value": 24840095.708333332,
+            "unit": "ns",
+            "range": "± 137207.73066475592"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 10485760, Format: \"zstd\", Level: \"smallest\")",
+            "value": 48027484.96969697,
+            "unit": "ns",
+            "range": "± 329844.5821818911"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 10485760, Format: \"zstd\", Level: \"smallest\")",
+            "value": 137304800.16666666,
+            "unit": "ns",
+            "range": "± 1083818.4559782238"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"brotli\", Level: \"fastest\")",
+            "value": 11583835.403645834,
+            "unit": "ns",
+            "range": "± 66143.83089443552"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"brotli\", Level: \"fastest\")",
+            "value": 115469418.26666667,
+            "unit": "ns",
+            "range": "± 446559.7049101623"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"brotli\", Level: \"optimal\")",
+            "value": 105679490.73333333,
+            "unit": "ns",
+            "range": "± 1077825.2658145386"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"brotli\", Level: \"optimal\")",
+            "value": 1040835284.6666666,
+            "unit": "ns",
+            "range": "± 2343598.2083062646"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"brotli\", Level: \"smallest\")",
+            "value": 1717117275.6666667,
+            "unit": "ns",
+            "range": "± 21643864.83051131"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"brotli\", Level: \"smallest\")",
+            "value": 17131815153.666666,
+            "unit": "ns",
+            "range": "± 15695664.153058873"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"gz\", Level: \"fastest\")",
+            "value": 19732313.104166668,
+            "unit": "ns",
+            "range": "± 40862.13412086376"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"gz\", Level: \"fastest\")",
+            "value": 203376852.66666666,
+            "unit": "ns",
+            "range": "± 1941066.8558033048"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"gz\", Level: \"optimal\")",
+            "value": 24481805.614583332,
+            "unit": "ns",
+            "range": "± 326624.21918044996"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"gz\", Level: \"optimal\")",
+            "value": 240336818.11111107,
+            "unit": "ns",
+            "range": "± 2388821.819988868"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"gz\", Level: \"smallest\")",
+            "value": 132404302.66666667,
+            "unit": "ns",
+            "range": "± 270271.4508106079"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"gz\", Level: \"smallest\")",
+            "value": 1336648362.6666667,
+            "unit": "ns",
+            "range": "± 3608068.5681858007"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"lz4\", Level: \"fastest\")",
+            "value": 28486398.770833332,
+            "unit": "ns",
+            "range": "± 79774.07652048762"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"lz4\", Level: \"fastest\")",
+            "value": 276816081.6666667,
+            "unit": "ns",
+            "range": "± 2044631.6784727594"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"lz4\", Level: \"optimal\")",
+            "value": 1044080688.3333334,
+            "unit": "ns",
+            "range": "± 1949017.9988241086"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"lz4\", Level: \"optimal\")",
+            "value": 19278308870,
+            "unit": "ns",
+            "range": "± 21242761.427716218"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"lz4\", Level: \"smallest\")",
+            "value": 2546982681.6666665,
+            "unit": "ns",
+            "range": "± 632827.9026278261"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"lz4\", Level: \"smallest\")",
+            "value": 25517244095.333332,
+            "unit": "ns",
+            "range": "± 15841351.963881943"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"zip\", Level: \"fastest\")",
+            "value": 21971113.953125,
+            "unit": "ns",
+            "range": "± 38475.78749243589"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"zip\", Level: \"fastest\")",
+            "value": 219908789.44444445,
+            "unit": "ns",
+            "range": "± 647340.2516981309"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"zip\", Level: \"optimal\")",
+            "value": 26042272.9375,
+            "unit": "ns",
+            "range": "± 79372.63479943754"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"zip\", Level: \"optimal\")",
+            "value": 260049963.5,
+            "unit": "ns",
+            "range": "± 1219722.1883374713"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"zip\", Level: \"smallest\")",
+            "value": 135987384.66666666,
+            "unit": "ns",
+            "range": "± 885933.7940171282"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"zip\", Level: \"smallest\")",
+            "value": 1363787082.3333333,
+            "unit": "ns",
+            "range": "± 15104349.338714672"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"zstd\", Level: \"fastest\")",
+            "value": 17540968.604166668,
+            "unit": "ns",
+            "range": "± 26496.75607231561"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"zstd\", Level: \"fastest\")",
+            "value": 180578666.33333334,
+            "unit": "ns",
+            "range": "± 421744.8343204692"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"zstd\", Level: \"optimal\")",
+            "value": 24628843.770833332,
+            "unit": "ns",
+            "range": "± 91620.78202373603"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"zstd\", Level: \"optimal\")",
+            "value": 244346661.66666666,
+            "unit": "ns",
+            "range": "± 607118.5493845296"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressSingleFile(FileSize: 104857600, Format: \"zstd\", Level: \"smallest\")",
+            "value": 132474291.58333333,
+            "unit": "ns",
+            "range": "± 2110360.323590579"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.CompressionBenchmarks.CompressBundle(FileSize: 104857600, Format: \"zstd\", Level: \"smallest\")",
+            "value": 988465826,
+            "unit": "ns",
+            "range": "± 17850231.603490163"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.PerfSmokeBenchmarks.CompressSingleFile(Format: \"brotli\")",
+            "value": 647597.6569010416,
+            "unit": "ns",
+            "range": "± 7059.170717795591"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.PerfSmokeBenchmarks.CompressBundle(Format: \"brotli\")",
+            "value": 2072208.83984375,
+            "unit": "ns",
+            "range": "± 81612.41652548398"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.PerfSmokeBenchmarks.CompressSingleFile(Format: \"gz\")",
+            "value": 1596761.8658854167,
+            "unit": "ns",
+            "range": "± 15326.76782362993"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.PerfSmokeBenchmarks.CompressBundle(Format: \"gz\")",
+            "value": 4886028.856770833,
+            "unit": "ns",
+            "range": "± 143402.79603942807"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.PerfSmokeBenchmarks.CompressSingleFile(Format: \"zip\")",
+            "value": 1674419.1171875,
+            "unit": "ns",
+            "range": "± 776.4187545472608"
+          },
+          {
+            "name": "Wolfgang.LogCompressor.Benchmarks.PerfSmokeBenchmarks.CompressBundle(Format: \"zip\")",
+            "value": 5095476.936197917,
+            "unit": "ns",
+            "range": "± 28668.849339018827"
           }
         ]
       }

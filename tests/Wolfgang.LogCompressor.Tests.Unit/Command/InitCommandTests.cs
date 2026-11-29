@@ -78,6 +78,24 @@ public sealed class InitCommandTests : IDisposable
 
 
 
+    [Fact]
+    public void InitCompress_when_outputNotGiven_expected_defaultCompressRsp()
+    {
+        // Kills the #303 String survivor on the Output default.
+        Assert.Equal("compress.rsp", new InitCompress().Output);
+    }
+
+
+
+    [Fact]
+    public void InitBundle_when_outputNotGiven_expected_defaultBundleRsp()
+    {
+        // Kills the #303 String survivor on the Output default.
+        Assert.Equal("bundle.rsp", new InitBundle().Output);
+    }
+
+
+
     public void Dispose()
     {
         _error.Dispose();

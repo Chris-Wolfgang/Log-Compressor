@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795356105122,
+  "lastUpdate": 1795932884441,
   "repoUrl": "https://github.com/Chris-Wolfgang/Log-Compressor",
   "entries": {
     "Mutation score": [
@@ -188,6 +188,33 @@ window.BENCHMARK_DATA = {
           {
             "name": "Mutation score (tests/Wolfgang.LogCompressor.Tests.Unit)",
             "value": 96.4,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang",
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "affcedd67ce5bbacc433ca79066efb9b62f42912",
+          "message": "fix: check the gzip trailer when decompressing .gz and .tar.gz (#466) (#467)\n\n* fix: check the gzip trailer when decompressing .gz and .tar.gz (#466)\n\nGZipStream returns a truncated archive's partial data without error, so\ndecompress restored a shorter file, reported success and deleted the\narchive. A new GZipTrailerCheckingStream compares the CRC-32 and length in\nthe trailer when the data ends and throws InvalidDataException on a\nmismatch; tar extraction now reads to the end of the compressed stream so\nthe check also runs for .tar.gz.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* test: drop the redundant LZ4Stream qualifier in the #448 tests\n\nInspectCode reported RedundantNameQualifier twice in\nLz4CompressionStrategyTests (added by #462); the file already imports\nK4os.Compression.LZ4.Streams.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* test: assert the small-archive throw without a Record.Exception closure\n\nInspectCode reported AccessToDisposedClosure on the Record.Exception lambda\nin GZipTrailerCheckingStreamTests (added by #467); Assert.Throws runs the\nlambda immediately and is annotated as such.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-11-29T02:18:26Z",
+          "url": "https://github.com/Chris-Wolfgang/Log-Compressor/commit/affcedd67ce5bbacc433ca79066efb9b62f42912"
+        },
+        "date": 1795932881090,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score (tests/Wolfgang.LogCompressor.Tests.Unit)",
+            "value": 96.96,
             "unit": "%"
           }
         ]

@@ -798,4 +798,42 @@ public sealed class DecompressServiceTests : IDisposable
             Path.GetFullPath(Assert.Single(_written).Key)
         );
     }
+
+
+
+    [Fact]
+    public async Task ExecuteAsync_when_nonBrotliArchiveThrowsInvalidOperation_expected_exceptionPropagates()
+    {
+        // Kills the #303 Logical survivor in IsArchiveFailure (&& -> ||): only the
+        // Brotli kinds count InvalidOperationException as a bad archive; for any
+        // other kind it is a programming error and must surface (#443).
+        var archive = SetupSingleArchive("a.gz", GzBytes("x"));
+        _fileSystem.CreateWrite(Arg.Any<string>()).Returns(_ => throw new InvalidOperationException("not an archive failure"));
+
+        await Assert.ThrowsAsync<InvalidOperationException>(() => _sut.ExecuteAsync(new DecompressionOptions { SourcePath = archive }));
+    }
+
+
+
+    [Fact]
+    public async Task ExecuteAsync_when_zipEntriesDifferOnlyInCase_expected_duplicateUnlessLinux()
+    {
+        // Kills the #303 Conditional survivor in NewEntrySet that matches the
+        // running OS's opposite: "App.log" and "app.log" are one file on Windows
+        // and macOS, two on Linux. (Each OS kills one of the two mutants.)
+        var archive = SetupSingleArchive("case.zip", ZipBytes(("App.log", "AAA"), ("app.log", "BBB")));
+
+        var results = await _sut.ExecuteAsync(new DecompressionOptions { SourcePath = archive, Force = true });
+
+        // One branch-free assertion so every line runs on every OS (the test
+        // assembly is gated at 100% line coverage). Off Linux the first entry is
+        // written before the second is rejected as a duplicate.
+        var caseSensitive = OperatingSystem.IsLinux();
+        var result = Assert.Single(results);
+        Assert.Equal
+        (
+            (caseSensitive, caseSensitive ? 2 : 1, !caseSensitive),
+            (result.Success, _written.Count, result.ErrorMessage?.Contains("more than one entry", StringComparison.Ordinal) == true)
+        );
+    }
 }

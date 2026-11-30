@@ -825,16 +825,15 @@ public sealed class DecompressServiceTests : IDisposable
 
         var results = await _sut.ExecuteAsync(new DecompressionOptions { SourcePath = archive, Force = true });
 
+        // One branch-free assertion so every line runs on every OS (the test
+        // assembly is gated at 100% line coverage). Off Linux the first entry is
+        // written before the second is rejected as a duplicate.
+        var caseSensitive = OperatingSystem.IsLinux();
         var result = Assert.Single(results);
-        if (OperatingSystem.IsLinux())
-        {
-            Assert.True(result.Success);
-            Assert.Equal(2, _written.Count);
-        }
-        else
-        {
-            Assert.False(result.Success);
-            Assert.Contains("more than one entry", result.ErrorMessage, StringComparison.Ordinal);
-        }
+        Assert.Equal
+        (
+            (caseSensitive, caseSensitive ? 2 : 1, !caseSensitive),
+            (result.Success, _written.Count, result.ErrorMessage?.Contains("more than one entry", StringComparison.Ordinal) == true)
+        );
     }
 }

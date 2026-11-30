@@ -159,4 +159,38 @@ public sealed class Lz4CompressionStrategyTests
         await using var decoder = LZ4Stream.Decode(new MemoryStream(corrupt));
         await Assert.ThrowsAsync<InvalidDataException>(() => decoder.CopyToAsync(Stream.Null));
     }
+
+
+
+    private async Task<byte> FrameFlagsAsync()
+    {
+        using var outputStream = new MemoryStream();
+        await _sut.CompressFileAsync(new MemoryStream(RandomLetters(1_000)), outputStream, "test.log");
+
+        // LZ4 frame: 4-byte magic number, then the FLG byte of the frame descriptor.
+        return outputStream.ToArray()[4];
+    }
+
+
+
+    [Fact]
+    public async Task CompressFileAsync_when_called_expected_frameDeclaresContentChecksum()
+    {
+        // Kills the #303 Boolean survivor on ContentChecksum: a flipped byte in
+        // the last block is caught by either checksum, so only the header tells.
+        var flags = await FrameFlagsAsync();
+
+        Assert.Equal(0x04, flags & 0x04);
+    }
+
+
+
+    [Fact]
+    public async Task CompressFileAsync_when_called_expected_frameDeclaresBlockChecksum()
+    {
+        // Kills the #303 Boolean survivor on BlockChecksum.
+        var flags = await FrameFlagsAsync();
+
+        Assert.Equal(0x10, flags & 0x10);
+    }
 }

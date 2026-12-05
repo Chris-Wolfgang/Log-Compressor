@@ -250,10 +250,12 @@ internal class DecompressService
             ArchiveKind.Zip => await ExtractZipAsync(archive, outputDir, options, cancellationToken).ConfigureAwait(false),
             // gzip checks its trailer when the data ends: GZipStream alone returns a truncated archive's partial data without error (#466).
             ArchiveKind.TarGz => await ExtractTarAsync(archive, outputDir, options, static s => new GZipTrailerCheckingStream(s), cancellationToken).ConfigureAwait(false),
+            // Stryker disable once Boolean : equivalent - ExtractTarAsync/ExtractRawAsync dispose the decompression stream and the archive stream with their own await using, so leaveOpen: false only adds a second, no-op dispose.
             ArchiveKind.TarBrotli => await ExtractTarAsync(archive, outputDir, options, static s => new BrotliStream(s, CompressionMode.Decompress, leaveOpen: true), cancellationToken).ConfigureAwait(false),
             ArchiveKind.TarZstd => await ExtractTarAsync(archive, outputDir, options, static s => new ZstdSharp.DecompressionStream(s, leaveOpen: true), cancellationToken).ConfigureAwait(false),
             ArchiveKind.TarLz4 => await ExtractTarAsync(archive, outputDir, options, static s => K4os.Compression.LZ4.Streams.LZ4Stream.Decode(s, leaveOpen: true), cancellationToken).ConfigureAwait(false),
             ArchiveKind.RawGz => await ExtractRawAsync(archive, outputDir, options, static s => new GZipTrailerCheckingStream(s), cancellationToken).ConfigureAwait(false),
+            // Stryker disable once Boolean : equivalent - ExtractTarAsync/ExtractRawAsync dispose the decompression stream and the archive stream with their own await using, so leaveOpen: false only adds a second, no-op dispose.
             ArchiveKind.RawBrotli => await ExtractRawAsync(archive, outputDir, options, static s => new BrotliStream(s, CompressionMode.Decompress, leaveOpen: true), cancellationToken).ConfigureAwait(false),
             // Stryker disable once Boolean : equivalent - ExtractTarAsync/ExtractRawAsync dispose the decompression stream and the archive stream with their own await using, so leaveOpen: false only adds a second, no-op dispose.
             ArchiveKind.RawZstd => await ExtractRawAsync(archive, outputDir, options, static s => new ZstdSharp.DecompressionStream(s, leaveOpen: true), cancellationToken).ConfigureAwait(false),
@@ -361,6 +363,7 @@ internal class DecompressService
     {
         // Windows and macOS file systems are case-insensitive by default, so
         // "App.log" and "app.log" are one file there.
+        // Stryker disable once Conditional : equivalent on the OS Stryker runs on - the mutant that forces the running OS's own answer cannot change behaviour there; ExecuteAsync_when_zipEntriesDifferOnlyInCase_expected_duplicateUnlessLinux kills the opposite one.
         return new HashSet<string>(OperatingSystem.IsLinux() ? StringComparer.Ordinal : StringComparer.OrdinalIgnoreCase);
     }
 

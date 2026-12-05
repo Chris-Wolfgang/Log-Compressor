@@ -134,6 +134,7 @@ internal sealed class GZipTrailerCheckingStream : Stream
     {
         // No finalizer here or in Stream, so this only runs from Dispose().
         _gzip.Dispose();
+        // Stryker disable once Statement : equivalent - Stream.Dispose(bool) is an empty virtual, so dropping the base call has no observable effect.
         base.Dispose(disposing);
     }
 

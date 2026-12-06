@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795932884441,
+  "lastUpdate": 1796537617049,
   "repoUrl": "https://github.com/Chris-Wolfgang/Log-Compressor",
   "entries": {
     "Mutation score": [
@@ -215,6 +215,33 @@ window.BENCHMARK_DATA = {
           {
             "name": "Mutation score (tests/Wolfgang.LogCompressor.Tests.Unit)",
             "value": 96.96,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang",
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "27766a874e0c80ef77ed786f1e0342b5a25d62d0",
+          "message": "test: annotate the remaining equivalent Stryker mutants (#303) (#478)\n\nBrotli leaveOpen (tar and raw), GZipTrailerCheckingStream's base.Dispose\ncall, and the OS-dependent case rule in NewEntrySet are equivalent where\nStryker runs; annotate them with Stryker disable once and the reason.\n\nRefs #303\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-05T17:17:10Z",
+          "url": "https://github.com/Chris-Wolfgang/Log-Compressor/commit/27766a874e0c80ef77ed786f1e0342b5a25d62d0"
+        },
+        "date": 1796537613928,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score (tests/Wolfgang.LogCompressor.Tests.Unit)",
+            "value": 99.39,
             "unit": "%"
           }
         ]

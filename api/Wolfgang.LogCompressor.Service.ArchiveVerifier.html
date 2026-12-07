@@ -16,7 +16,7 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/Log-Compressor/new/v0.4.3/apiSpec/new?filename=Wolfgang_LogCompressor_Service_ArchiveVerifier.md&amp;value=---%0Auid%3A%20Wolfgang.LogCompressor.Service.ArchiveVerifier%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/Log-Compressor/new/v0.5.0/apiSpec/new?filename=Wolfgang_LogCompressor_Service_ArchiveVerifier.md&amp;value=---%0Auid%3A%20Wolfgang.LogCompressor.Service.ArchiveVerifier%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -75,7 +75,7 @@
 
 
   <h1 id="Wolfgang_LogCompressor_Service_ArchiveVerifier" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier" class="text-break">
-Class ArchiveVerifier  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L25"><i class="bi bi-code-slash"></i></a>
+Class ArchiveVerifier  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L25"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -157,7 +157,7 @@ uncompressed size when the caller knows it.</p>
 
   <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier__ctor_Microsoft_Extensions_Logging_ILogger_Wolfgang_LogCompressor_Service_ArchiveVerifier__" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.#ctor(Microsoft.Extensions.Logging.ILogger{Wolfgang.LogCompressor.Service.ArchiveVerifier})">
   ArchiveVerifier(ILogger&lt;ArchiveVerifier&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L35"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L35"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="Wolfgang.LogCompressor.Service.ArchiveVerifier.html">ArchiveVerifier</a> class.</p>
@@ -193,7 +193,7 @@ uncompressed size when the caller knows it.</p>
 
   <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier__logger" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier._logger">
   _logger
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L27"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L27"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -226,16 +226,16 @@ uncompressed size when the caller knows it.</p>
 
   <a id="Wolfgang_LogCompressor_Service_ArchiveVerifier_DrainAsync_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync*"></a>
 
-  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_DrainAsync_System_IO_Stream_System_IO_Hashing_Crc32_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync(System.IO.Stream,System.IO.Hashing.Crc32)">
-  DrainAsync(Stream, Crc32?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L248"><i class="bi bi-code-slash"></i></a>
+  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_DrainAsync_System_IO_Stream_System_IO_Hashing_Crc32_System_Threading_CancellationToken_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync(System.IO.Stream,System.IO.Hashing.Crc32,System.Threading.CancellationToken)">
+  DrainAsync(Stream, Crc32?, CancellationToken)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L298"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">private static Task&lt;long&gt; DrainAsync(Stream stream, Crc32? hasher)</code></pre>
+    <pre><code class="lang-csharp hljs">private static Task&lt;long&gt; DrainAsync(Stream stream, Crc32? hasher, CancellationToken cancellationToken)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -243,6 +243,8 @@ uncompressed size when the caller knows it.</p>
     <dt><code>stream</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.stream">Stream</a></dt>
     <dd></dd>
     <dt><code>hasher</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.hashing.crc32">Crc32</a></dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
     <dd></dd>
   </dl>
 
@@ -266,7 +268,7 @@ uncompressed size when the caller knows it.</p>
 
   <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_EnsureExpectedSize_System_Int64_System_Nullable_System_Int64__" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.EnsureExpectedSize(System.Int64,System.Nullable{System.Int64})">
   EnsureExpectedSize(long, long?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L238"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L288"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -297,9 +299,9 @@ uncompressed size when the caller knows it.</p>
 
   <a id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyAsync_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync*"></a>
 
-  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyAsync_System_String_System_String_System_Nullable_System_Int64__" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync(System.String,System.String,System.Nullable{System.Int64})">
-  VerifyAsync(string, string, long?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L44"><i class="bi bi-code-slash"></i></a>
+  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyAsync_System_String_System_String_System_Nullable_System_Int64__System_Threading_CancellationToken_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync(System.String,System.String,System.Nullable{System.Int64},System.Threading.CancellationToken)">
+  VerifyAsync(string, string, long?, CancellationToken)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L44"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Verifies that the archive at the specified path can be read successfully
@@ -308,7 +310,7 @@ and is complete.</p>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public Task&lt;bool&gt; VerifyAsync(string archivePath, string format, long? expectedUncompressedSize = null)</code></pre>
+    <pre><code class="lang-csharp hljs">public Task&lt;bool&gt; VerifyAsync(string archivePath, string format, long? expectedUncompressedSize = null, CancellationToken cancellationToken = default)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -326,6 +328,10 @@ truncated archives in formats whose decompressor does not fail on
 truncation — modern .NET's <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.compression.gzipstream">GZipStream</a>
 and <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.compression.brotlistream">BrotliStream</a> return partial data
 instead of throwing.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>A token to cancel the verification. A cancellation is thrown as
+<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a>, not reported as a failed verification.</p>
 </dd>
   </dl>
 
@@ -348,16 +354,16 @@ instead of throwing.</p>
 
   <a id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyByFormatAsync_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync*"></a>
 
-  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyByFormatAsync_System_String_System_String_System_Nullable_System_Int64__" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync(System.String,System.String,System.Nullable{System.Int64})">
-  VerifyByFormatAsync(string, string, long?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L68"><i class="bi bi-code-slash"></i></a>
+  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyByFormatAsync_System_String_System_String_System_Nullable_System_Int64__System_Threading_CancellationToken_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync(System.String,System.String,System.Nullable{System.Int64},System.Threading.CancellationToken)">
+  VerifyByFormatAsync(string, string, long?, CancellationToken)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L73"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">private static Task VerifyByFormatAsync(string archivePath, string format, long? expectedUncompressedSize)</code></pre>
+    <pre><code class="lang-csharp hljs">private static Task VerifyByFormatAsync(string archivePath, string format, long? expectedUncompressedSize, CancellationToken cancellationToken)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -367,6 +373,8 @@ instead of throwing.</p>
     <dt><code>format</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
     <dd></dd>
     <dt><code>expectedUncompressedSize</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a>?</dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
     <dd></dd>
   </dl>
 
@@ -388,16 +396,16 @@ instead of throwing.</p>
 
   <a id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyGZipAsync_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync*"></a>
 
-  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyGZipAsync_System_String_System_Nullable_System_Int64__" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync(System.String,System.Nullable{System.Int64})">
-  VerifyGZipAsync(string, long?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L174"><i class="bi bi-code-slash"></i></a>
+  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyGZipAsync_System_String_System_Nullable_System_Int64__System_Func_System_IO_Stream_System_Threading_CancellationToken_System_Threading_Tasks_Task__System_Threading_CancellationToken_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync(System.String,System.Nullable{System.Int64},System.Func{System.IO.Stream,System.Threading.CancellationToken,System.Threading.Tasks.Task},System.Threading.CancellationToken)">
+  VerifyGZipAsync(string, long?, Func&lt;Stream, CancellationToken, Task&gt;?, CancellationToken)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L200"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">private static Task VerifyGZipAsync(string path, long? expectedSize)</code></pre>
+    <pre><code class="lang-csharp hljs">private static Task VerifyGZipAsync(string path, long? expectedSize, Func&lt;Stream, CancellationToken, Task&gt;? consume, CancellationToken cancellationToken)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -405,6 +413,10 @@ instead of throwing.</p>
     <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
     <dd></dd>
     <dt><code>expectedSize</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a>?</dt>
+    <dd></dd>
+    <dt><code>consume</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-3">Func</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.stream">Stream</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
     <dd></dd>
   </dl>
 
@@ -426,21 +438,23 @@ instead of throwing.</p>
 
   <a id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyReadableAsync_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync*"></a>
 
-  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyReadableAsync_System_String_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync(System.String)">
-  VerifyReadableAsync(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L273"><i class="bi bi-code-slash"></i></a>
+  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyReadableAsync_System_String_System_Threading_CancellationToken_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync(System.String,System.Threading.CancellationToken)">
+  VerifyReadableAsync(string, CancellationToken)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L324"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">private static Task VerifyReadableAsync(string path)</code></pre>
+    <pre><code class="lang-csharp hljs">private static Task VerifyReadableAsync(string path, CancellationToken cancellationToken)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
     <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
     <dd></dd>
   </dl>
 
@@ -462,16 +476,16 @@ instead of throwing.</p>
 
   <a id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifySizedDecompressionAsync_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync*"></a>
 
-  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifySizedDecompressionAsync_System_String_System_Func_System_IO_Stream_System_IO_Stream__System_Nullable_System_Int64__" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream},System.Nullable{System.Int64})">
-  VerifySizedDecompressionAsync(string, Func&lt;Stream, Stream&gt;, long?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L217"><i class="bi bi-code-slash"></i></a>
+  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifySizedDecompressionAsync_System_String_System_Func_System_IO_Stream_System_IO_Stream__System_Nullable_System_Int64__System_Threading_CancellationToken_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream},System.Nullable{System.Int64},System.Threading.CancellationToken)">
+  VerifySizedDecompressionAsync(string, Func&lt;Stream, Stream&gt;, long?, CancellationToken)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L265"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">private static Task VerifySizedDecompressionAsync(string path, Func&lt;Stream, Stream&gt; decompressorFactory, long? expectedSize)</code></pre>
+    <pre><code class="lang-csharp hljs">private static Task VerifySizedDecompressionAsync(string path, Func&lt;Stream, Stream&gt; decompressorFactory, long? expectedSize, CancellationToken cancellationToken)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -481,6 +495,8 @@ instead of throwing.</p>
     <dt><code>decompressorFactory</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.stream">Stream</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.stream">Stream</a>&gt;</dt>
     <dd></dd>
     <dt><code>expectedSize</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a>?</dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
     <dd></dd>
   </dl>
 
@@ -502,16 +518,16 @@ instead of throwing.</p>
 
   <a id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyTarStreamAsync_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync*"></a>
 
-  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyTarStreamAsync_System_String_System_Func_System_IO_Stream_System_IO_Stream__" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream})">
-  VerifyTarStreamAsync(string, Func&lt;Stream, Stream&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L153"><i class="bi bi-code-slash"></i></a>
+  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyTarStreamAsync_System_String_System_Func_System_IO_Stream_System_IO_Stream__System_Threading_CancellationToken_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream},System.Threading.CancellationToken)">
+  VerifyTarStreamAsync(string, Func&lt;Stream, Stream&gt;, CancellationToken)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L166"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">private static Task VerifyTarStreamAsync(string path, Func&lt;Stream, Stream&gt; decompressorFactory)</code></pre>
+    <pre><code class="lang-csharp hljs">private static Task VerifyTarStreamAsync(string path, Func&lt;Stream, Stream&gt; decompressorFactory, CancellationToken cancellationToken)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -519,6 +535,8 @@ instead of throwing.</p>
     <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
     <dd></dd>
     <dt><code>decompressorFactory</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.stream">Stream</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.stream">Stream</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
     <dd></dd>
   </dl>
 
@@ -540,21 +558,61 @@ instead of throwing.</p>
 
   <a id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyZipAsync_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync*"></a>
 
-  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyZipAsync_System_String_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync(System.String)">
-  VerifyZipAsync(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L123"><i class="bi bi-code-slash"></i></a>
+  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyZipAsync_System_String_System_Threading_CancellationToken_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync(System.String,System.Threading.CancellationToken)">
+  VerifyZipAsync(string, CancellationToken)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L131"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">private static Task VerifyZipAsync(string path)</code></pre>
+    <pre><code class="lang-csharp hljs">private static Task VerifyZipAsync(string path, CancellationToken cancellationToken)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
     <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Wolfgang_LogCompressor_Service_ArchiveVerifier_WalkTarAsync_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.WalkTarAsync*"></a>
+
+  <h3 id="Wolfgang_LogCompressor_Service_ArchiveVerifier_WalkTarAsync_System_IO_Stream_System_Threading_CancellationToken_" data-uid="Wolfgang.LogCompressor.Service.ArchiveVerifier.WalkTarAsync(System.IO.Stream,System.Threading.CancellationToken)">
+  WalkTarAsync(Stream, CancellationToken)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L181"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">private static Task WalkTarAsync(Stream tarStream, CancellationToken cancellationToken)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tarStream</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.stream">Stream</a></dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
     <dd></dd>
   </dl>
 
@@ -578,7 +636,7 @@ instead of throwing.</p>
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L25" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/ArchiveVerifier.cs/#L25" class="edit-link">Edit this page</a>
         </div>
 
 

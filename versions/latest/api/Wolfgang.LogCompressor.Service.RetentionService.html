@@ -16,7 +16,7 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/Log-Compressor/new/v0.4.3/apiSpec/new?filename=Wolfgang_LogCompressor_Service_RetentionService.md&amp;value=---%0Auid%3A%20Wolfgang.LogCompressor.Service.RetentionService%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/Log-Compressor/new/v0.5.0/apiSpec/new?filename=Wolfgang_LogCompressor_Service_RetentionService.md&amp;value=---%0Auid%3A%20Wolfgang.LogCompressor.Service.RetentionService%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -75,7 +75,7 @@
 
 
   <h1 id="Wolfgang_LogCompressor_Service_RetentionService" data-uid="Wolfgang.LogCompressor.Service.RetentionService" class="text-break">
-Class RetentionService  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L9"><i class="bi bi-code-slash"></i></a>
+Class RetentionService  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L10"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -140,7 +140,7 @@ Class RetentionService  <a class="header-action link-secondary" title="View sour
 
   <h3 id="Wolfgang_LogCompressor_Service_RetentionService__ctor_Wolfgang_LogCompressor_Abstraction_IFileSystem_Microsoft_Extensions_Logging_ILogger_Wolfgang_LogCompressor_Service_RetentionService__System_TimeProvider_" data-uid="Wolfgang.LogCompressor.Service.RetentionService.#ctor(Wolfgang.LogCompressor.Abstraction.IFileSystem,Microsoft.Extensions.Logging.ILogger{Wolfgang.LogCompressor.Service.RetentionService},System.TimeProvider)">
   RetentionService(IFileSystem, ILogger&lt;RetentionService&gt;, TimeProvider)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L31"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L55"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="Wolfgang.LogCompressor.Service.RetentionService.html">RetentionService</a> class.</p>
@@ -182,7 +182,7 @@ Class RetentionService  <a class="header-action link-secondary" title="View sour
 
   <h3 id="Wolfgang_LogCompressor_Service_RetentionService_ArchiveExtensions" data-uid="Wolfgang.LogCompressor.Service.RetentionService.ArchiveExtensions">
   ArchiveExtensions
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L14"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L15"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -210,9 +210,69 @@ Class RetentionService  <a class="header-action link-secondary" title="View sour
 
 
 
+  <h3 id="Wolfgang_LogCompressor_Service_RetentionService_LogcArchiveName" data-uid="Wolfgang.LogCompressor.Service.RetentionService.LogcArchiveName">
+  LogcArchiveName
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L27"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">private static readonly Regex LogcArchiveName</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.regularexpressions.regex">Regex</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Wolfgang_LogCompressor_Service_RetentionService_LogcArchiveTail" data-uid="Wolfgang.LogCompressor.Service.RetentionService.LogcArchiveTail">
+  LogcArchiveTail
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L36"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">private static readonly Regex LogcArchiveTail</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.regularexpressions.regex">Regex</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
   <h3 id="Wolfgang_LogCompressor_Service_RetentionService__fileSystem" data-uid="Wolfgang.LogCompressor.Service.RetentionService._fileSystem">
   _fileSystem
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L19"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L43"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -242,7 +302,7 @@ Class RetentionService  <a class="header-action link-secondary" title="View sour
 
   <h3 id="Wolfgang_LogCompressor_Service_RetentionService__logger" data-uid="Wolfgang.LogCompressor.Service.RetentionService._logger">
   _logger
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L20"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L44"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -272,7 +332,7 @@ Class RetentionService  <a class="header-action link-secondary" title="View sour
 
   <h3 id="Wolfgang_LogCompressor_Service_RetentionService__timeProvider" data-uid="Wolfgang.LogCompressor.Service.RetentionService._timeProvider">
   _timeProvider
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L21"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L45"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -305,17 +365,20 @@ Class RetentionService  <a class="header-action link-secondary" title="View sour
 
   <a id="Wolfgang_LogCompressor_Service_RetentionService_DeleteOldArchives_" data-uid="Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives*"></a>
 
-  <h3 id="Wolfgang_LogCompressor_Service_RetentionService_DeleteOldArchives_System_String_System_Int32_" data-uid="Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives(System.String,System.Int32)">
-  DeleteOldArchives(string, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L50"><i class="bi bi-code-slash"></i></a>
+  <h3 id="Wolfgang_LogCompressor_Service_RetentionService_DeleteOldArchives_System_String_System_Int32_System_IO_SearchOption_System_String_" data-uid="Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives(System.String,System.Int32,System.IO.SearchOption,System.String)">
+  DeleteOldArchives(string, int, SearchOption, string?)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L85"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Deletes compressed archives older than the specified number of days.</p>
+  <div class="markdown level1 summary"><p>Deletes archives that logc produced and that are older than the specified number of days.
+Only files whose names match logc's own naming pattern
+(<code>&lt;name&gt;-yyyy-MM-dd_HH-mm-ss[ to yyyy-MM-dd_HH-mm-ss][-N].&lt;archive extension&gt;</code>)
+are candidates; any other file is left alone, whatever its extension.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public int DeleteOldArchives(string directory, int olderThanDays)</code></pre>
+    <pre><code class="lang-csharp hljs">public int DeleteOldArchives(string directory, int olderThanDays, SearchOption searchOption = SearchOption.TopDirectoryOnly, string? baseName = null)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -325,6 +388,14 @@ Class RetentionService  <a class="header-action link-secondary" title="View sour
 </dd>
     <dt><code>olderThanDays</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
     <dd><p>Delete archives last modified more than this many days ago.</p>
+</dd>
+    <dt><code>searchOption</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.searchoption">SearchOption</a></dt>
+    <dd><p><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.searchoption#system-io-searchoption-alldirectories">AllDirectories</a> to include subdirectories (where a recursive compress
+without <code>--output</code> writes its archives); otherwise only the top level.</p>
+</dd>
+    <dt><code>baseName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>When set, only archives whose name starts with <code>&lt;baseName&gt;-</code> are candidates (a bundle
+knows the base name of the archives it writes); otherwise every logc-named archive is.</p>
 </dd>
   </dl>
 
@@ -349,7 +420,7 @@ Class RetentionService  <a class="header-action link-secondary" title="View sour
 
   <h3 id="Wolfgang_LogCompressor_Service_RetentionService_IsArchiveFile_System_String_" data-uid="Wolfgang.LogCompressor.Service.RetentionService.IsArchiveFile(System.String)">
   IsArchiveFile(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L97"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L145"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -381,11 +452,49 @@ Class RetentionService  <a class="header-action link-secondary" title="View sour
 
 
 
+  <a id="Wolfgang_LogCompressor_Service_RetentionService_IsRetentionCandidate_" data-uid="Wolfgang.LogCompressor.Service.RetentionService.IsRetentionCandidate*"></a>
+
+  <h3 id="Wolfgang_LogCompressor_Service_RetentionService_IsRetentionCandidate_System_String_System_String_" data-uid="Wolfgang.LogCompressor.Service.RetentionService.IsRetentionCandidate(System.String,System.String)">
+  IsRetentionCandidate(string, string?)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L132"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">internal static bool IsRetentionCandidate(string fileName, string? baseName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>fileName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>baseName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
 
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L9" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/src/Wolfgang.LogCompressor/Service/RetentionService.cs/#L10" class="edit-link">Edit this page</a>
         </div>
 
 

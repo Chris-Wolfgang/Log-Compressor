@@ -16,7 +16,7 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/docfx_project/docs/getting-started.md/#L1">
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/docfx_project/docs/getting-started.md/#L1">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -76,17 +76,53 @@
 <p>This guide will help you quickly get up and running with Wolfgang.LogCompressor — the <code>logc</code> command-line tool for compressing log files.</p>
 <h2 id="prerequisites">Prerequisites</h2>
 <ul>
-<li>.NET 10.0 SDK or later (to build from source)</li>
 <li>A terminal on Windows, Linux, or macOS</li>
+<li>.NET 10.0 SDK or later only if you build from source</li>
 </ul>
 <h2 id="installation">Installation</h2>
-<p>Wolfgang.LogCompressor ships as a self-contained single-file executable (<code>logc</code>) — no .NET runtime is required on the target machine. Until v0.1.0 is published, build it from source:</p>
+<p>Wolfgang.LogCompressor ships as a self-contained single-file executable (<code>logc</code>) — no .NET runtime is required on the target machine. Each release attaches one archive per platform:</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Download</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows (x64)</td>
+<td><a href="https://github.com/Chris-Wolfgang/Log-Compressor/releases/latest/download/logc-win-x64.zip">logc-win-x64.zip</a></td>
+</tr>
+<tr>
+<td>Linux (x64)</td>
+<td><a href="https://github.com/Chris-Wolfgang/Log-Compressor/releases/latest/download/logc-linux-x64.tar.gz">logc-linux-x64.tar.gz</a></td>
+</tr>
+<tr>
+<td>Linux (ARM64)</td>
+<td><a href="https://github.com/Chris-Wolfgang/Log-Compressor/releases/latest/download/logc-linux-arm64.tar.gz">logc-linux-arm64.tar.gz</a></td>
+</tr>
+<tr>
+<td>macOS (Apple silicon, ARM64)</td>
+<td><a href="https://github.com/Chris-Wolfgang/Log-Compressor/releases/latest/download/logc-osx-arm64.tar.gz">logc-osx-arm64.tar.gz</a></td>
+</tr>
+<tr>
+<td>macOS (Intel, x64)</td>
+<td><a href="https://github.com/Chris-Wolfgang/Log-Compressor/releases/latest/download/logc-osx-x64.tar.gz">logc-osx-x64.tar.gz</a></td>
+</tr>
+</tbody>
+</table>
+<p>Each archive contains <code>logc</code> and its <code>AppSettings.json</code>; keep the two together in one folder.</p>
+<pre><code class="lang-bash">curl -L -o logc-linux-x64.tar.gz \
+  https://github.com/Chris-Wolfgang/Log-Compressor/releases/latest/download/logc-linux-x64.tar.gz
+mkdir -p ~/logc &amp;&amp; tar -xzf logc-linux-x64.tar.gz -C ~/logc
+chmod +x ~/logc/logc
+</code></pre>
+<p>To build from source instead:</p>
 <pre><code class="lang-bash">git clone https://github.com/Chris-Wolfgang/Log-Compressor.git
 cd Log-Compressor
-git checkout initial-dev
-dotnet publish src/Wolfgang.LogCompressor -c Release -r linux-x64 --self-contained -p:PublishSingleFile=true
+dotnet publish src/Wolfgang.LogCompressor -c Release -r linux-x64 --self-contained
 </code></pre>
-<p>Replace <code>linux-x64</code> with <code>win-x64</code> or <code>osx-x64</code> for your platform. The resulting <code>logc</code> binary is written to <code>bin/Release/net10.0/&lt;rid&gt;/publish/</code> — copy it to your server and run it.</p>
+<p>Replace <code>linux-x64</code> with <code>win-x64</code>, <code>linux-arm64</code>, <code>osx-arm64</code> or <code>osx-x64</code> for your platform. The output (<code>logc</code> plus <code>AppSettings.json</code>) is written to <code>src/Wolfgang.LogCompressor/bin/Release/net10.0/&lt;rid&gt;/publish/</code> — copy both to your server.</p>
 <h2 id="quick-start">Quick Start</h2>
 <p>Compress a single log file (the original is deleted only after the archive is written successfully):</p>
 <pre><code class="lang-bash">logc compress /var/log/myapp/app.log
@@ -113,7 +149,7 @@ dotnet publish src/Wolfgang.LogCompressor -c Release -r linux-x64 --self-contain
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/docfx_project/docs/getting-started.md/#L1" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/docfx_project/docs/getting-started.md/#L1" class="edit-link">Edit this page</a>
         </div>
 
         <div class="next-article d-print-none border-top" id="nextArticle"></div>

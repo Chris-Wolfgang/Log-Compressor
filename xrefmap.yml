@@ -1,18 +1,6 @@
 ### YamlMime:XRefMap
 sorted: true
 references:
-- uid: McMaster.Extensions.CommandLineUtils
-  name: McMaster.Extensions.CommandLineUtils
-  href: api/McMaster.Extensions.CommandLineUtils.html
-  commentId: N:McMaster.Extensions.CommandLineUtils
-  fullName: McMaster.Extensions.CommandLineUtils
-  nameWithType: McMaster.Extensions.CommandLineUtils
-- uid: McMaster.Extensions.CommandLineUtils.GenerateMetadataAttribute
-  name: GenerateMetadataAttribute
-  href: api/McMaster.Extensions.CommandLineUtils.GenerateMetadataAttribute.html
-  commentId: T:McMaster.Extensions.CommandLineUtils.GenerateMetadataAttribute
-  fullName: McMaster.Extensions.CommandLineUtils.GenerateMetadataAttribute
-  nameWithType: GenerateMetadataAttribute
 - uid: Wolfgang.LogCompressor
   name: Wolfgang.LogCompressor
   href: api/Wolfgang.LogCompressor.html
@@ -31,15 +19,15 @@ references:
   commentId: T:Wolfgang.LogCompressor.Abstraction.IArchiveVerifier
   fullName: Wolfgang.LogCompressor.Abstraction.IArchiveVerifier
   nameWithType: IArchiveVerifier
-- uid: Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.VerifyAsync(System.String,System.String,System.Nullable{System.Int64})
-  name: VerifyAsync(string, string, long?)
-  href: api/Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.html#Wolfgang_LogCompressor_Abstraction_IArchiveVerifier_VerifyAsync_System_String_System_String_System_Nullable_System_Int64__
-  commentId: M:Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.VerifyAsync(System.String,System.String,System.Nullable{System.Int64})
-  name.vb: VerifyAsync(String, String, Long?)
-  fullName: Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.VerifyAsync(string, string, long?)
-  fullName.vb: Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.VerifyAsync(String, String, Long?)
-  nameWithType: IArchiveVerifier.VerifyAsync(string, string, long?)
-  nameWithType.vb: IArchiveVerifier.VerifyAsync(String, String, Long?)
+- uid: Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.VerifyAsync(System.String,System.String,System.Nullable{System.Int64},System.Threading.CancellationToken)
+  name: VerifyAsync(string, string, long?, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.html#Wolfgang_LogCompressor_Abstraction_IArchiveVerifier_VerifyAsync_System_String_System_String_System_Nullable_System_Int64__System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.VerifyAsync(System.String,System.String,System.Nullable{System.Int64},System.Threading.CancellationToken)
+  name.vb: VerifyAsync(String, String, Long?, CancellationToken)
+  fullName: Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.VerifyAsync(string, string, long?, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.VerifyAsync(String, String, Long?, System.Threading.CancellationToken)
+  nameWithType: IArchiveVerifier.VerifyAsync(string, string, long?, CancellationToken)
+  nameWithType.vb: IArchiveVerifier.VerifyAsync(String, String, Long?, CancellationToken)
 - uid: Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.VerifyAsync*
   name: VerifyAsync
   href: api/Wolfgang.LogCompressor.Abstraction.IArchiveVerifier.html#Wolfgang_LogCompressor_Abstraction_IArchiveVerifier_VerifyAsync_
@@ -289,6 +277,22 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Abstraction.IFileSystem.GetFileInfo
   nameWithType: IFileSystem.GetFileInfo
+- uid: Wolfgang.LogCompressor.Abstraction.IFileSystem.MoveFile(System.String,System.String,System.Boolean)
+  name: MoveFile(string, string, bool)
+  href: api/Wolfgang.LogCompressor.Abstraction.IFileSystem.html#Wolfgang_LogCompressor_Abstraction_IFileSystem_MoveFile_System_String_System_String_System_Boolean_
+  commentId: M:Wolfgang.LogCompressor.Abstraction.IFileSystem.MoveFile(System.String,System.String,System.Boolean)
+  name.vb: MoveFile(String, String, Boolean)
+  fullName: Wolfgang.LogCompressor.Abstraction.IFileSystem.MoveFile(string, string, bool)
+  fullName.vb: Wolfgang.LogCompressor.Abstraction.IFileSystem.MoveFile(String, String, Boolean)
+  nameWithType: IFileSystem.MoveFile(string, string, bool)
+  nameWithType.vb: IFileSystem.MoveFile(String, String, Boolean)
+- uid: Wolfgang.LogCompressor.Abstraction.IFileSystem.MoveFile*
+  name: MoveFile
+  href: api/Wolfgang.LogCompressor.Abstraction.IFileSystem.html#Wolfgang_LogCompressor_Abstraction_IFileSystem_MoveFile_
+  commentId: Overload:Wolfgang.LogCompressor.Abstraction.IFileSystem.MoveFile
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Abstraction.IFileSystem.MoveFile
+  nameWithType: IFileSystem.MoveFile
 - uid: Wolfgang.LogCompressor.Abstraction.IFileSystem.OpenRead(System.String)
   name: OpenRead(string)
   href: api/Wolfgang.LogCompressor.Abstraction.IFileSystem.html#Wolfgang_LogCompressor_Abstraction_IFileSystem_OpenRead_System_String_
@@ -545,6 +549,19 @@ references:
   commentId: T:Wolfgang.LogCompressor.Command.InitBundle
   fullName: Wolfgang.LogCompressor.Command.InitBundle
   nameWithType: InitBundle
+- uid: Wolfgang.LogCompressor.Command.InitBundle.Force
+  name: Force
+  href: api/Wolfgang.LogCompressor.Command.InitBundle.html#Wolfgang_LogCompressor_Command_InitBundle_Force
+  commentId: P:Wolfgang.LogCompressor.Command.InitBundle.Force
+  fullName: Wolfgang.LogCompressor.Command.InitBundle.Force
+  nameWithType: InitBundle.Force
+- uid: Wolfgang.LogCompressor.Command.InitBundle.Force*
+  name: Force
+  href: api/Wolfgang.LogCompressor.Command.InitBundle.html#Wolfgang_LogCompressor_Command_InitBundle_Force_
+  commentId: Overload:Wolfgang.LogCompressor.Command.InitBundle.Force
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Command.InitBundle.Force
+  nameWithType: InitBundle.Force
 - uid: Wolfgang.LogCompressor.Command.InitBundle.OnExecuteAsync(McMaster.Extensions.CommandLineUtils.IConsole,Microsoft.Extensions.Logging.ILogger{Wolfgang.LogCompressor.Command.InitBundle})
   name: OnExecuteAsync(IConsole, ILogger<InitBundle>)
   href: api/Wolfgang.LogCompressor.Command.InitBundle.html#Wolfgang_LogCompressor_Command_InitBundle_OnExecuteAsync_McMaster_Extensions_CommandLineUtils_IConsole_Microsoft_Extensions_Logging_ILogger_Wolfgang_LogCompressor_Command_InitBundle__
@@ -586,6 +603,19 @@ references:
   commentId: T:Wolfgang.LogCompressor.Command.InitCompress
   fullName: Wolfgang.LogCompressor.Command.InitCompress
   nameWithType: InitCompress
+- uid: Wolfgang.LogCompressor.Command.InitCompress.Force
+  name: Force
+  href: api/Wolfgang.LogCompressor.Command.InitCompress.html#Wolfgang_LogCompressor_Command_InitCompress_Force
+  commentId: P:Wolfgang.LogCompressor.Command.InitCompress.Force
+  fullName: Wolfgang.LogCompressor.Command.InitCompress.Force
+  nameWithType: InitCompress.Force
+- uid: Wolfgang.LogCompressor.Command.InitCompress.Force*
+  name: Force
+  href: api/Wolfgang.LogCompressor.Command.InitCompress.html#Wolfgang_LogCompressor_Command_InitCompress_Force_
+  commentId: Overload:Wolfgang.LogCompressor.Command.InitCompress.Force
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Command.InitCompress.Force
+  nameWithType: InitCompress.Force
 - uid: Wolfgang.LogCompressor.Command.InitCompress.OnExecuteAsync(McMaster.Extensions.CommandLineUtils.IConsole,Microsoft.Extensions.Logging.ILogger{Wolfgang.LogCompressor.Command.InitCompress})
   name: OnExecuteAsync(IConsole, ILogger<InitCompress>)
   href: api/Wolfgang.LogCompressor.Command.InitCompress.html#Wolfgang_LogCompressor_Command_InitCompress_OnExecuteAsync_McMaster_Extensions_CommandLineUtils_IConsole_Microsoft_Extensions_Logging_ILogger_Wolfgang_LogCompressor_Command_InitCompress__
@@ -621,6 +651,66 @@ references:
   commentId: F:Wolfgang.LogCompressor.Command.InitCompress.TemplateContent
   fullName: Wolfgang.LogCompressor.Command.InitCompress.TemplateContent
   nameWithType: InitCompress.TemplateContent
+- uid: Wolfgang.LogCompressor.Command.LockFailureConsole
+  name: LockFailureConsole
+  href: api/Wolfgang.LogCompressor.Command.LockFailureConsole.html
+  commentId: T:Wolfgang.LogCompressor.Command.LockFailureConsole
+  fullName: Wolfgang.LogCompressor.Command.LockFailureConsole
+  nameWithType: LockFailureConsole
+- uid: Wolfgang.LogCompressor.Command.LockFailureConsole.ReportAsync(McMaster.Extensions.CommandLineUtils.IConsole,Wolfgang.LogCompressor.Service.ProcessLock,System.String)
+  name: ReportAsync(IConsole, ProcessLock, string)
+  href: api/Wolfgang.LogCompressor.Command.LockFailureConsole.html#Wolfgang_LogCompressor_Command_LockFailureConsole_ReportAsync_McMaster_Extensions_CommandLineUtils_IConsole_Wolfgang_LogCompressor_Service_ProcessLock_System_String_
+  commentId: M:Wolfgang.LogCompressor.Command.LockFailureConsole.ReportAsync(McMaster.Extensions.CommandLineUtils.IConsole,Wolfgang.LogCompressor.Service.ProcessLock,System.String)
+  name.vb: ReportAsync(IConsole, ProcessLock, String)
+  fullName: Wolfgang.LogCompressor.Command.LockFailureConsole.ReportAsync(McMaster.Extensions.CommandLineUtils.IConsole, Wolfgang.LogCompressor.Service.ProcessLock, string)
+  fullName.vb: Wolfgang.LogCompressor.Command.LockFailureConsole.ReportAsync(McMaster.Extensions.CommandLineUtils.IConsole, Wolfgang.LogCompressor.Service.ProcessLock, String)
+  nameWithType: LockFailureConsole.ReportAsync(IConsole, ProcessLock, string)
+  nameWithType.vb: LockFailureConsole.ReportAsync(IConsole, ProcessLock, String)
+- uid: Wolfgang.LogCompressor.Command.LockFailureConsole.ReportAsync*
+  name: ReportAsync
+  href: api/Wolfgang.LogCompressor.Command.LockFailureConsole.html#Wolfgang_LogCompressor_Command_LockFailureConsole_ReportAsync_
+  commentId: Overload:Wolfgang.LogCompressor.Command.LockFailureConsole.ReportAsync
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Command.LockFailureConsole.ReportAsync
+  nameWithType: LockFailureConsole.ReportAsync
+- uid: Wolfgang.LogCompressor.Command.RunOptionValidation
+  name: RunOptionValidation
+  href: api/Wolfgang.LogCompressor.Command.RunOptionValidation.html
+  commentId: T:Wolfgang.LogCompressor.Command.RunOptionValidation
+  fullName: Wolfgang.LogCompressor.Command.RunOptionValidation
+  nameWithType: RunOptionValidation
+- uid: Wolfgang.LogCompressor.Command.RunOptionValidation.IsValidReportFormat(System.String)
+  name: IsValidReportFormat(string)
+  href: api/Wolfgang.LogCompressor.Command.RunOptionValidation.html#Wolfgang_LogCompressor_Command_RunOptionValidation_IsValidReportFormat_System_String_
+  commentId: M:Wolfgang.LogCompressor.Command.RunOptionValidation.IsValidReportFormat(System.String)
+  name.vb: IsValidReportFormat(String)
+  fullName: Wolfgang.LogCompressor.Command.RunOptionValidation.IsValidReportFormat(string)
+  fullName.vb: Wolfgang.LogCompressor.Command.RunOptionValidation.IsValidReportFormat(String)
+  nameWithType: RunOptionValidation.IsValidReportFormat(string)
+  nameWithType.vb: RunOptionValidation.IsValidReportFormat(String)
+- uid: Wolfgang.LogCompressor.Command.RunOptionValidation.IsValidReportFormat*
+  name: IsValidReportFormat
+  href: api/Wolfgang.LogCompressor.Command.RunOptionValidation.html#Wolfgang_LogCompressor_Command_RunOptionValidation_IsValidReportFormat_
+  commentId: Overload:Wolfgang.LogCompressor.Command.RunOptionValidation.IsValidReportFormat
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Command.RunOptionValidation.IsValidReportFormat
+  nameWithType: RunOptionValidation.IsValidReportFormat
+- uid: Wolfgang.LogCompressor.Command.RunOptionValidation.Validate(System.String,System.String,System.String)
+  name: Validate(string, string?, string?)
+  href: api/Wolfgang.LogCompressor.Command.RunOptionValidation.html#Wolfgang_LogCompressor_Command_RunOptionValidation_Validate_System_String_System_String_System_String_
+  commentId: M:Wolfgang.LogCompressor.Command.RunOptionValidation.Validate(System.String,System.String,System.String)
+  name.vb: Validate(String, String, String)
+  fullName: Wolfgang.LogCompressor.Command.RunOptionValidation.Validate(string, string?, string?)
+  fullName.vb: Wolfgang.LogCompressor.Command.RunOptionValidation.Validate(String, String, String)
+  nameWithType: RunOptionValidation.Validate(string, string?, string?)
+  nameWithType.vb: RunOptionValidation.Validate(String, String, String)
+- uid: Wolfgang.LogCompressor.Command.RunOptionValidation.Validate*
+  name: Validate
+  href: api/Wolfgang.LogCompressor.Command.RunOptionValidation.html#Wolfgang_LogCompressor_Command_RunOptionValidation_Validate_
+  commentId: Overload:Wolfgang.LogCompressor.Command.RunOptionValidation.Validate
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Command.RunOptionValidation.Validate
+  nameWithType: RunOptionValidation.Validate
 - uid: Wolfgang.LogCompressor.Command.SharedOptions
   name: SharedOptions
   href: api/Wolfgang.LogCompressor.Command.SharedOptions.html
@@ -714,22 +804,6 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Command.SharedOptions.IsValidDateTime
   nameWithType: SharedOptions.IsValidDateTime
-- uid: Wolfgang.LogCompressor.Command.SharedOptions.IsValidReportFormat(System.String)
-  name: IsValidReportFormat(string)
-  href: api/Wolfgang.LogCompressor.Command.SharedOptions.html#Wolfgang_LogCompressor_Command_SharedOptions_IsValidReportFormat_System_String_
-  commentId: M:Wolfgang.LogCompressor.Command.SharedOptions.IsValidReportFormat(System.String)
-  name.vb: IsValidReportFormat(String)
-  fullName: Wolfgang.LogCompressor.Command.SharedOptions.IsValidReportFormat(string)
-  fullName.vb: Wolfgang.LogCompressor.Command.SharedOptions.IsValidReportFormat(String)
-  nameWithType: SharedOptions.IsValidReportFormat(string)
-  nameWithType.vb: SharedOptions.IsValidReportFormat(String)
-- uid: Wolfgang.LogCompressor.Command.SharedOptions.IsValidReportFormat*
-  name: IsValidReportFormat
-  href: api/Wolfgang.LogCompressor.Command.SharedOptions.html#Wolfgang_LogCompressor_Command_SharedOptions_IsValidReportFormat_
-  commentId: Overload:Wolfgang.LogCompressor.Command.SharedOptions.IsValidReportFormat
-  isSpec: "True"
-  fullName: Wolfgang.LogCompressor.Command.SharedOptions.IsValidReportFormat
-  nameWithType: SharedOptions.IsValidReportFormat
 - uid: Wolfgang.LogCompressor.Command.SharedOptions.Level
   name: Level
   href: api/Wolfgang.LogCompressor.Command.SharedOptions.html#Wolfgang_LogCompressor_Command_SharedOptions_Level
@@ -1184,6 +1258,22 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Framework.FileSinkOptions.Path
   nameWithType: FileSinkOptions.Path
+- uid: Wolfgang.LogCompressor.Framework.FileSinkOptions.ResolvePath(System.String,System.String)
+  name: ResolvePath(string, string)
+  href: api/Wolfgang.LogCompressor.Framework.FileSinkOptions.html#Wolfgang_LogCompressor_Framework_FileSinkOptions_ResolvePath_System_String_System_String_
+  commentId: M:Wolfgang.LogCompressor.Framework.FileSinkOptions.ResolvePath(System.String,System.String)
+  name.vb: ResolvePath(String, String)
+  fullName: Wolfgang.LogCompressor.Framework.FileSinkOptions.ResolvePath(string, string)
+  fullName.vb: Wolfgang.LogCompressor.Framework.FileSinkOptions.ResolvePath(String, String)
+  nameWithType: FileSinkOptions.ResolvePath(string, string)
+  nameWithType.vb: FileSinkOptions.ResolvePath(String, String)
+- uid: Wolfgang.LogCompressor.Framework.FileSinkOptions.ResolvePath*
+  name: ResolvePath
+  href: api/Wolfgang.LogCompressor.Framework.FileSinkOptions.html#Wolfgang_LogCompressor_Framework_FileSinkOptions_ResolvePath_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.FileSinkOptions.ResolvePath
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.FileSinkOptions.ResolvePath
+  nameWithType: FileSinkOptions.ResolvePath
 - uid: Wolfgang.LogCompressor.Framework.FileSinkOptions.RollOnFileSizeLimit
   name: RollOnFileSizeLimit
   href: api/Wolfgang.LogCompressor.Framework.FileSinkOptions.html#Wolfgang_LogCompressor_Framework_FileSinkOptions_RollOnFileSizeLimit
@@ -1306,6 +1396,238 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Framework.LoggingOptions.Overrides
   nameWithType: LoggingOptions.Overrides
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder
+  name: LoggingOptionsBinder
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html
+  commentId: T:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder
+  nameWithType: LoggingOptionsBinder
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Bind(Microsoft.Extensions.Configuration.IConfigurationSection)
+  name: Bind(IConfigurationSection)
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_Bind_Microsoft_Extensions_Configuration_IConfigurationSection_
+  commentId: M:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Bind(Microsoft.Extensions.Configuration.IConfigurationSection)
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Bind(Microsoft.Extensions.Configuration.IConfigurationSection)
+  nameWithType: LoggingOptionsBinder.Bind(IConfigurationSection)
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Bind*
+  name: Bind
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_Bind_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Bind
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Bind
+  nameWithType: LoggingOptionsBinder.Bind
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ConversionFailed(Microsoft.Extensions.Configuration.IConfigurationSection,System.String,System.Type)
+  name: ConversionFailed(IConfigurationSection, string, Type)
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_ConversionFailed_Microsoft_Extensions_Configuration_IConfigurationSection_System_String_System_Type_
+  commentId: M:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ConversionFailed(Microsoft.Extensions.Configuration.IConfigurationSection,System.String,System.Type)
+  name.vb: ConversionFailed(IConfigurationSection, String, Type)
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ConversionFailed(Microsoft.Extensions.Configuration.IConfigurationSection, string, System.Type)
+  fullName.vb: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ConversionFailed(Microsoft.Extensions.Configuration.IConfigurationSection, String, System.Type)
+  nameWithType: LoggingOptionsBinder.ConversionFailed(IConfigurationSection, string, Type)
+  nameWithType.vb: LoggingOptionsBinder.ConversionFailed(IConfigurationSection, String, Type)
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ConversionFailed*
+  name: ConversionFailed
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_ConversionFailed_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ConversionFailed
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ConversionFailed
+  nameWithType: LoggingOptionsBinder.ConversionFailed
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Parse*
+  name: Parse
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_Parse_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Parse
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Parse
+  nameWithType: LoggingOptionsBinder.Parse
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Parse``1(Microsoft.Extensions.Configuration.IConfigurationSection,System.String)
+  name: Parse<T>(IConfigurationSection, string)
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_Parse__1_Microsoft_Extensions_Configuration_IConfigurationSection_System_String_
+  commentId: M:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Parse``1(Microsoft.Extensions.Configuration.IConfigurationSection,System.String)
+  name.vb: Parse(Of T)(IConfigurationSection, String)
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Parse<T>(Microsoft.Extensions.Configuration.IConfigurationSection, string)
+  fullName.vb: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.Parse(Of T)(Microsoft.Extensions.Configuration.IConfigurationSection, String)
+  nameWithType: LoggingOptionsBinder.Parse<T>(IConfigurationSection, string)
+  nameWithType.vb: LoggingOptionsBinder.Parse(Of T)(IConfigurationSection, String)
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadBool(Microsoft.Extensions.Configuration.IConfigurationSection,System.String,System.Boolean)
+  name: ReadBool(IConfigurationSection, string, bool)
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_ReadBool_Microsoft_Extensions_Configuration_IConfigurationSection_System_String_System_Boolean_
+  commentId: M:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadBool(Microsoft.Extensions.Configuration.IConfigurationSection,System.String,System.Boolean)
+  name.vb: ReadBool(IConfigurationSection, String, Boolean)
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadBool(Microsoft.Extensions.Configuration.IConfigurationSection, string, bool)
+  fullName.vb: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadBool(Microsoft.Extensions.Configuration.IConfigurationSection, String, Boolean)
+  nameWithType: LoggingOptionsBinder.ReadBool(IConfigurationSection, string, bool)
+  nameWithType.vb: LoggingOptionsBinder.ReadBool(IConfigurationSection, String, Boolean)
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadBool*
+  name: ReadBool
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_ReadBool_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadBool
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadBool
+  nameWithType: LoggingOptionsBinder.ReadBool
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadEnum*
+  name: ReadEnum
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_ReadEnum_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadEnum
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadEnum
+  nameWithType: LoggingOptionsBinder.ReadEnum
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadEnum``1(Microsoft.Extensions.Configuration.IConfigurationSection,System.String,``0)
+  name: ReadEnum<T>(IConfigurationSection, string, T)
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_ReadEnum__1_Microsoft_Extensions_Configuration_IConfigurationSection_System_String___0_
+  commentId: M:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadEnum``1(Microsoft.Extensions.Configuration.IConfigurationSection,System.String,``0)
+  name.vb: ReadEnum(Of T)(IConfigurationSection, String, T)
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadEnum<T>(Microsoft.Extensions.Configuration.IConfigurationSection, string, T)
+  fullName.vb: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadEnum(Of T)(Microsoft.Extensions.Configuration.IConfigurationSection, String, T)
+  nameWithType: LoggingOptionsBinder.ReadEnum<T>(IConfigurationSection, string, T)
+  nameWithType.vb: LoggingOptionsBinder.ReadEnum(Of T)(IConfigurationSection, String, T)
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadLong(Microsoft.Extensions.Configuration.IConfigurationSection,System.String,System.Int64)
+  name: ReadLong(IConfigurationSection, string, long)
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_ReadLong_Microsoft_Extensions_Configuration_IConfigurationSection_System_String_System_Int64_
+  commentId: M:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadLong(Microsoft.Extensions.Configuration.IConfigurationSection,System.String,System.Int64)
+  name.vb: ReadLong(IConfigurationSection, String, Long)
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadLong(Microsoft.Extensions.Configuration.IConfigurationSection, string, long)
+  fullName.vb: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadLong(Microsoft.Extensions.Configuration.IConfigurationSection, String, Long)
+  nameWithType: LoggingOptionsBinder.ReadLong(IConfigurationSection, string, long)
+  nameWithType.vb: LoggingOptionsBinder.ReadLong(IConfigurationSection, String, Long)
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadLong*
+  name: ReadLong
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_ReadLong_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadLong
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadLong
+  nameWithType: LoggingOptionsBinder.ReadLong
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadString(Microsoft.Extensions.Configuration.IConfigurationSection,System.String,System.String)
+  name: ReadString(IConfigurationSection, string, string)
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_ReadString_Microsoft_Extensions_Configuration_IConfigurationSection_System_String_System_String_
+  commentId: M:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadString(Microsoft.Extensions.Configuration.IConfigurationSection,System.String,System.String)
+  name.vb: ReadString(IConfigurationSection, String, String)
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadString(Microsoft.Extensions.Configuration.IConfigurationSection, string, string)
+  fullName.vb: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadString(Microsoft.Extensions.Configuration.IConfigurationSection, String, String)
+  nameWithType: LoggingOptionsBinder.ReadString(IConfigurationSection, string, string)
+  nameWithType.vb: LoggingOptionsBinder.ReadString(IConfigurationSection, String, String)
+- uid: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadString*
+  name: ReadString
+  href: api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html#Wolfgang_LogCompressor_Framework_LoggingOptionsBinder_ReadString_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadString
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.ReadString
+  nameWithType: LoggingOptionsBinder.ReadString
+- uid: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer
+  name: ResponseFileSanitizer
+  href: api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.html
+  commentId: T:Wolfgang.LogCompressor.Framework.ResponseFileSanitizer
+  fullName: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer
+  nameWithType: ResponseFileSanitizer
+- uid: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.InitCommand
+  name: InitCommand
+  href: api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.html#Wolfgang_LogCompressor_Framework_ResponseFileSanitizer_InitCommand
+  commentId: F:Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.InitCommand
+  fullName: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.InitCommand
+  nameWithType: ResponseFileSanitizer.InitCommand
+- uid: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.IsMishandled(System.String)
+  name: IsMishandled(string)
+  href: api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.html#Wolfgang_LogCompressor_Framework_ResponseFileSanitizer_IsMishandled_System_String_
+  commentId: M:Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.IsMishandled(System.String)
+  name.vb: IsMishandled(String)
+  fullName: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.IsMishandled(string)
+  fullName.vb: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.IsMishandled(String)
+  nameWithType: ResponseFileSanitizer.IsMishandled(string)
+  nameWithType.vb: ResponseFileSanitizer.IsMishandled(String)
+- uid: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.IsMishandled*
+  name: IsMishandled
+  href: api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.html#Wolfgang_LogCompressor_Framework_ResponseFileSanitizer_IsMishandled_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.IsMishandled
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.IsMishandled
+  nameWithType: ResponseFileSanitizer.IsMishandled
+- uid: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeArgumentAsync(System.String,System.String,System.Collections.Generic.List{System.String},System.Threading.CancellationToken)
+  name: SanitizeArgumentAsync(string, string, List<string>, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.html#Wolfgang_LogCompressor_Framework_ResponseFileSanitizer_SanitizeArgumentAsync_System_String_System_String_System_Collections_Generic_List_System_String__System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeArgumentAsync(System.String,System.String,System.Collections.Generic.List{System.String},System.Threading.CancellationToken)
+  name.vb: SanitizeArgumentAsync(String, String, List(Of String), CancellationToken)
+  fullName: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeArgumentAsync(string, string, System.Collections.Generic.List<string>, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeArgumentAsync(String, String, System.Collections.Generic.List(Of String), System.Threading.CancellationToken)
+  nameWithType: ResponseFileSanitizer.SanitizeArgumentAsync(string, string, List<string>, CancellationToken)
+  nameWithType.vb: ResponseFileSanitizer.SanitizeArgumentAsync(String, String, List(Of String), CancellationToken)
+- uid: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeArgumentAsync*
+  name: SanitizeArgumentAsync
+  href: api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.html#Wolfgang_LogCompressor_Framework_ResponseFileSanitizer_SanitizeArgumentAsync_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeArgumentAsync
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeArgumentAsync
+  nameWithType: ResponseFileSanitizer.SanitizeArgumentAsync
+- uid: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeAsync(System.String[],System.String,System.Threading.CancellationToken)
+  name: SanitizeAsync(string[], string?, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.html#Wolfgang_LogCompressor_Framework_ResponseFileSanitizer_SanitizeAsync_System_String___System_String_System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeAsync(System.String[],System.String,System.Threading.CancellationToken)
+  name.vb: SanitizeAsync(String(), String, CancellationToken)
+  fullName: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeAsync(string[], string?, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeAsync(String(), String, System.Threading.CancellationToken)
+  nameWithType: ResponseFileSanitizer.SanitizeAsync(string[], string?, CancellationToken)
+  nameWithType.vb: ResponseFileSanitizer.SanitizeAsync(String(), String, CancellationToken)
+- uid: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeAsync*
+  name: SanitizeAsync
+  href: api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.html#Wolfgang_LogCompressor_Framework_ResponseFileSanitizer_SanitizeAsync_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeAsync
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.SanitizeAsync
+  nameWithType: ResponseFileSanitizer.SanitizeAsync
+- uid: Wolfgang.LogCompressor.Framework.SanitizedArguments
+  name: SanitizedArguments
+  href: api/Wolfgang.LogCompressor.Framework.SanitizedArguments.html
+  commentId: T:Wolfgang.LogCompressor.Framework.SanitizedArguments
+  fullName: Wolfgang.LogCompressor.Framework.SanitizedArguments
+  nameWithType: SanitizedArguments
+- uid: Wolfgang.LogCompressor.Framework.SanitizedArguments.#ctor(System.String[],System.Collections.Generic.IReadOnlyList{System.String})
+  name: SanitizedArguments(string[], IReadOnlyList<string>)
+  href: api/Wolfgang.LogCompressor.Framework.SanitizedArguments.html#Wolfgang_LogCompressor_Framework_SanitizedArguments__ctor_System_String___System_Collections_Generic_IReadOnlyList_System_String__
+  commentId: M:Wolfgang.LogCompressor.Framework.SanitizedArguments.#ctor(System.String[],System.Collections.Generic.IReadOnlyList{System.String})
+  name.vb: New(String(), IReadOnlyList(Of String))
+  fullName: Wolfgang.LogCompressor.Framework.SanitizedArguments.SanitizedArguments(string[], System.Collections.Generic.IReadOnlyList<string>)
+  fullName.vb: Wolfgang.LogCompressor.Framework.SanitizedArguments.New(String(), System.Collections.Generic.IReadOnlyList(Of String))
+  nameWithType: SanitizedArguments.SanitizedArguments(string[], IReadOnlyList<string>)
+  nameWithType.vb: SanitizedArguments.New(String(), IReadOnlyList(Of String))
+- uid: Wolfgang.LogCompressor.Framework.SanitizedArguments.#ctor*
+  name: SanitizedArguments
+  href: api/Wolfgang.LogCompressor.Framework.SanitizedArguments.html#Wolfgang_LogCompressor_Framework_SanitizedArguments__ctor_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.SanitizedArguments.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Wolfgang.LogCompressor.Framework.SanitizedArguments.SanitizedArguments
+  fullName.vb: Wolfgang.LogCompressor.Framework.SanitizedArguments.New
+  nameWithType: SanitizedArguments.SanitizedArguments
+  nameWithType.vb: SanitizedArguments.New
+- uid: Wolfgang.LogCompressor.Framework.SanitizedArguments.Args
+  name: Args
+  href: api/Wolfgang.LogCompressor.Framework.SanitizedArguments.html#Wolfgang_LogCompressor_Framework_SanitizedArguments_Args
+  commentId: P:Wolfgang.LogCompressor.Framework.SanitizedArguments.Args
+  fullName: Wolfgang.LogCompressor.Framework.SanitizedArguments.Args
+  nameWithType: SanitizedArguments.Args
+- uid: Wolfgang.LogCompressor.Framework.SanitizedArguments.Args*
+  name: Args
+  href: api/Wolfgang.LogCompressor.Framework.SanitizedArguments.html#Wolfgang_LogCompressor_Framework_SanitizedArguments_Args_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.SanitizedArguments.Args
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.SanitizedArguments.Args
+  nameWithType: SanitizedArguments.Args
+- uid: Wolfgang.LogCompressor.Framework.SanitizedArguments.Dispose
+  name: Dispose()
+  href: api/Wolfgang.LogCompressor.Framework.SanitizedArguments.html#Wolfgang_LogCompressor_Framework_SanitizedArguments_Dispose
+  commentId: M:Wolfgang.LogCompressor.Framework.SanitizedArguments.Dispose
+  fullName: Wolfgang.LogCompressor.Framework.SanitizedArguments.Dispose()
+  nameWithType: SanitizedArguments.Dispose()
+- uid: Wolfgang.LogCompressor.Framework.SanitizedArguments.Dispose*
+  name: Dispose
+  href: api/Wolfgang.LogCompressor.Framework.SanitizedArguments.html#Wolfgang_LogCompressor_Framework_SanitizedArguments_Dispose_
+  commentId: Overload:Wolfgang.LogCompressor.Framework.SanitizedArguments.Dispose
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Framework.SanitizedArguments.Dispose
+  nameWithType: SanitizedArguments.Dispose
+- uid: Wolfgang.LogCompressor.Framework.SanitizedArguments._temporaryFiles
+  name: _temporaryFiles
+  href: api/Wolfgang.LogCompressor.Framework.SanitizedArguments.html#Wolfgang_LogCompressor_Framework_SanitizedArguments__temporaryFiles
+  commentId: F:Wolfgang.LogCompressor.Framework.SanitizedArguments._temporaryFiles
+  fullName: Wolfgang.LogCompressor.Framework.SanitizedArguments._temporaryFiles
+  nameWithType: SanitizedArguments._temporaryFiles
 - uid: Wolfgang.LogCompressor.Framework.SerilogConfigurator
   name: SerilogConfigurator
   href: api/Wolfgang.LogCompressor.Framework.SerilogConfigurator.html
@@ -2017,6 +2339,22 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Program.OnExecute
   nameWithType: Program.OnExecute
+- uid: Wolfgang.LogCompressor.Program.PrecompileValueParsers(McMaster.Extensions.CommandLineUtils.CommandLineApplication{Wolfgang.LogCompressor.Program})
+  name: PrecompileValueParsers(CommandLineApplication<Program>)
+  href: api/Wolfgang.LogCompressor.Program.html#Wolfgang_LogCompressor_Program_PrecompileValueParsers_McMaster_Extensions_CommandLineUtils_CommandLineApplication_Wolfgang_LogCompressor_Program__
+  commentId: M:Wolfgang.LogCompressor.Program.PrecompileValueParsers(McMaster.Extensions.CommandLineUtils.CommandLineApplication{Wolfgang.LogCompressor.Program})
+  name.vb: PrecompileValueParsers(CommandLineApplication(Of Program))
+  fullName: Wolfgang.LogCompressor.Program.PrecompileValueParsers(McMaster.Extensions.CommandLineUtils.CommandLineApplication<Wolfgang.LogCompressor.Program>)
+  fullName.vb: Wolfgang.LogCompressor.Program.PrecompileValueParsers(McMaster.Extensions.CommandLineUtils.CommandLineApplication(Of Wolfgang.LogCompressor.Program))
+  nameWithType: Program.PrecompileValueParsers(CommandLineApplication<Program>)
+  nameWithType.vb: Program.PrecompileValueParsers(CommandLineApplication(Of Program))
+- uid: Wolfgang.LogCompressor.Program.PrecompileValueParsers*
+  name: PrecompileValueParsers
+  href: api/Wolfgang.LogCompressor.Program.html#Wolfgang_LogCompressor_Program_PrecompileValueParsers_
+  commentId: Overload:Wolfgang.LogCompressor.Program.PrecompileValueParsers
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Program.PrecompileValueParsers
+  nameWithType: Program.PrecompileValueParsers
 - uid: Wolfgang.LogCompressor.Service
   name: Wolfgang.LogCompressor.Service
   href: api/Wolfgang.LogCompressor.Service.html
@@ -2048,15 +2386,15 @@ references:
   fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.New
   nameWithType: ArchiveVerifier.ArchiveVerifier
   nameWithType.vb: ArchiveVerifier.New
-- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync(System.IO.Stream,System.IO.Hashing.Crc32)
-  name: DrainAsync(Stream, Crc32?)
-  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_DrainAsync_System_IO_Stream_System_IO_Hashing_Crc32_
-  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync(System.IO.Stream,System.IO.Hashing.Crc32)
-  name.vb: DrainAsync(Stream, Crc32)
-  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync(System.IO.Stream, System.IO.Hashing.Crc32?)
-  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync(System.IO.Stream, System.IO.Hashing.Crc32)
-  nameWithType: ArchiveVerifier.DrainAsync(Stream, Crc32?)
-  nameWithType.vb: ArchiveVerifier.DrainAsync(Stream, Crc32)
+- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync(System.IO.Stream,System.IO.Hashing.Crc32,System.Threading.CancellationToken)
+  name: DrainAsync(Stream, Crc32?, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_DrainAsync_System_IO_Stream_System_IO_Hashing_Crc32_System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync(System.IO.Stream,System.IO.Hashing.Crc32,System.Threading.CancellationToken)
+  name.vb: DrainAsync(Stream, Crc32, CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync(System.IO.Stream, System.IO.Hashing.Crc32?, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync(System.IO.Stream, System.IO.Hashing.Crc32, System.Threading.CancellationToken)
+  nameWithType: ArchiveVerifier.DrainAsync(Stream, Crc32?, CancellationToken)
+  nameWithType.vb: ArchiveVerifier.DrainAsync(Stream, Crc32, CancellationToken)
 - uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.DrainAsync*
   name: DrainAsync
   href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_DrainAsync_
@@ -2080,15 +2418,15 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.EnsureExpectedSize
   nameWithType: ArchiveVerifier.EnsureExpectedSize
-- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync(System.String,System.String,System.Nullable{System.Int64})
-  name: VerifyAsync(string, string, long?)
-  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyAsync_System_String_System_String_System_Nullable_System_Int64__
-  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync(System.String,System.String,System.Nullable{System.Int64})
-  name.vb: VerifyAsync(String, String, Long?)
-  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync(string, string, long?)
-  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync(String, String, Long?)
-  nameWithType: ArchiveVerifier.VerifyAsync(string, string, long?)
-  nameWithType.vb: ArchiveVerifier.VerifyAsync(String, String, Long?)
+- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync(System.String,System.String,System.Nullable{System.Int64},System.Threading.CancellationToken)
+  name: VerifyAsync(string, string, long?, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyAsync_System_String_System_String_System_Nullable_System_Int64__System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync(System.String,System.String,System.Nullable{System.Int64},System.Threading.CancellationToken)
+  name.vb: VerifyAsync(String, String, Long?, CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync(string, string, long?, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync(String, String, Long?, System.Threading.CancellationToken)
+  nameWithType: ArchiveVerifier.VerifyAsync(string, string, long?, CancellationToken)
+  nameWithType.vb: ArchiveVerifier.VerifyAsync(String, String, Long?, CancellationToken)
 - uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync*
   name: VerifyAsync
   href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyAsync_
@@ -2096,15 +2434,15 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyAsync
   nameWithType: ArchiveVerifier.VerifyAsync
-- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync(System.String,System.String,System.Nullable{System.Int64})
-  name: VerifyByFormatAsync(string, string, long?)
-  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyByFormatAsync_System_String_System_String_System_Nullable_System_Int64__
-  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync(System.String,System.String,System.Nullable{System.Int64})
-  name.vb: VerifyByFormatAsync(String, String, Long?)
-  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync(string, string, long?)
-  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync(String, String, Long?)
-  nameWithType: ArchiveVerifier.VerifyByFormatAsync(string, string, long?)
-  nameWithType.vb: ArchiveVerifier.VerifyByFormatAsync(String, String, Long?)
+- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync(System.String,System.String,System.Nullable{System.Int64},System.Threading.CancellationToken)
+  name: VerifyByFormatAsync(string, string, long?, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyByFormatAsync_System_String_System_String_System_Nullable_System_Int64__System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync(System.String,System.String,System.Nullable{System.Int64},System.Threading.CancellationToken)
+  name.vb: VerifyByFormatAsync(String, String, Long?, CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync(string, string, long?, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync(String, String, Long?, System.Threading.CancellationToken)
+  nameWithType: ArchiveVerifier.VerifyByFormatAsync(string, string, long?, CancellationToken)
+  nameWithType.vb: ArchiveVerifier.VerifyByFormatAsync(String, String, Long?, CancellationToken)
 - uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync*
   name: VerifyByFormatAsync
   href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyByFormatAsync_
@@ -2112,15 +2450,15 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyByFormatAsync
   nameWithType: ArchiveVerifier.VerifyByFormatAsync
-- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync(System.String,System.Nullable{System.Int64})
-  name: VerifyGZipAsync(string, long?)
-  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyGZipAsync_System_String_System_Nullable_System_Int64__
-  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync(System.String,System.Nullable{System.Int64})
-  name.vb: VerifyGZipAsync(String, Long?)
-  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync(string, long?)
-  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync(String, Long?)
-  nameWithType: ArchiveVerifier.VerifyGZipAsync(string, long?)
-  nameWithType.vb: ArchiveVerifier.VerifyGZipAsync(String, Long?)
+- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync(System.String,System.Nullable{System.Int64},System.Func{System.IO.Stream,System.Threading.CancellationToken,System.Threading.Tasks.Task},System.Threading.CancellationToken)
+  name: VerifyGZipAsync(string, long?, Func<Stream, CancellationToken, Task>?, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyGZipAsync_System_String_System_Nullable_System_Int64__System_Func_System_IO_Stream_System_Threading_CancellationToken_System_Threading_Tasks_Task__System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync(System.String,System.Nullable{System.Int64},System.Func{System.IO.Stream,System.Threading.CancellationToken,System.Threading.Tasks.Task},System.Threading.CancellationToken)
+  name.vb: VerifyGZipAsync(String, Long?, Func(Of Stream, CancellationToken, Task), CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync(string, long?, System.Func<System.IO.Stream, System.Threading.CancellationToken, System.Threading.Tasks.Task>?, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync(String, Long?, System.Func(Of System.IO.Stream, System.Threading.CancellationToken, System.Threading.Tasks.Task), System.Threading.CancellationToken)
+  nameWithType: ArchiveVerifier.VerifyGZipAsync(string, long?, Func<Stream, CancellationToken, Task>?, CancellationToken)
+  nameWithType.vb: ArchiveVerifier.VerifyGZipAsync(String, Long?, Func(Of Stream, CancellationToken, Task), CancellationToken)
 - uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync*
   name: VerifyGZipAsync
   href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyGZipAsync_
@@ -2128,15 +2466,15 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyGZipAsync
   nameWithType: ArchiveVerifier.VerifyGZipAsync
-- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync(System.String)
-  name: VerifyReadableAsync(string)
-  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyReadableAsync_System_String_
-  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync(System.String)
-  name.vb: VerifyReadableAsync(String)
-  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync(string)
-  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync(String)
-  nameWithType: ArchiveVerifier.VerifyReadableAsync(string)
-  nameWithType.vb: ArchiveVerifier.VerifyReadableAsync(String)
+- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync(System.String,System.Threading.CancellationToken)
+  name: VerifyReadableAsync(string, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyReadableAsync_System_String_System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync(System.String,System.Threading.CancellationToken)
+  name.vb: VerifyReadableAsync(String, CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync(string, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync(String, System.Threading.CancellationToken)
+  nameWithType: ArchiveVerifier.VerifyReadableAsync(string, CancellationToken)
+  nameWithType.vb: ArchiveVerifier.VerifyReadableAsync(String, CancellationToken)
 - uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync*
   name: VerifyReadableAsync
   href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyReadableAsync_
@@ -2144,15 +2482,15 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyReadableAsync
   nameWithType: ArchiveVerifier.VerifyReadableAsync
-- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream},System.Nullable{System.Int64})
-  name: VerifySizedDecompressionAsync(string, Func<Stream, Stream>, long?)
-  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifySizedDecompressionAsync_System_String_System_Func_System_IO_Stream_System_IO_Stream__System_Nullable_System_Int64__
-  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream},System.Nullable{System.Int64})
-  name.vb: VerifySizedDecompressionAsync(String, Func(Of Stream, Stream), Long?)
-  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync(string, System.Func<System.IO.Stream, System.IO.Stream>, long?)
-  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync(String, System.Func(Of System.IO.Stream, System.IO.Stream), Long?)
-  nameWithType: ArchiveVerifier.VerifySizedDecompressionAsync(string, Func<Stream, Stream>, long?)
-  nameWithType.vb: ArchiveVerifier.VerifySizedDecompressionAsync(String, Func(Of Stream, Stream), Long?)
+- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream},System.Nullable{System.Int64},System.Threading.CancellationToken)
+  name: VerifySizedDecompressionAsync(string, Func<Stream, Stream>, long?, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifySizedDecompressionAsync_System_String_System_Func_System_IO_Stream_System_IO_Stream__System_Nullable_System_Int64__System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream},System.Nullable{System.Int64},System.Threading.CancellationToken)
+  name.vb: VerifySizedDecompressionAsync(String, Func(Of Stream, Stream), Long?, CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync(string, System.Func<System.IO.Stream, System.IO.Stream>, long?, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync(String, System.Func(Of System.IO.Stream, System.IO.Stream), Long?, System.Threading.CancellationToken)
+  nameWithType: ArchiveVerifier.VerifySizedDecompressionAsync(string, Func<Stream, Stream>, long?, CancellationToken)
+  nameWithType.vb: ArchiveVerifier.VerifySizedDecompressionAsync(String, Func(Of Stream, Stream), Long?, CancellationToken)
 - uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync*
   name: VerifySizedDecompressionAsync
   href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifySizedDecompressionAsync_
@@ -2160,15 +2498,15 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifySizedDecompressionAsync
   nameWithType: ArchiveVerifier.VerifySizedDecompressionAsync
-- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream})
-  name: VerifyTarStreamAsync(string, Func<Stream, Stream>)
-  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyTarStreamAsync_System_String_System_Func_System_IO_Stream_System_IO_Stream__
-  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream})
-  name.vb: VerifyTarStreamAsync(String, Func(Of Stream, Stream))
-  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync(string, System.Func<System.IO.Stream, System.IO.Stream>)
-  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync(String, System.Func(Of System.IO.Stream, System.IO.Stream))
-  nameWithType: ArchiveVerifier.VerifyTarStreamAsync(string, Func<Stream, Stream>)
-  nameWithType.vb: ArchiveVerifier.VerifyTarStreamAsync(String, Func(Of Stream, Stream))
+- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream},System.Threading.CancellationToken)
+  name: VerifyTarStreamAsync(string, Func<Stream, Stream>, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyTarStreamAsync_System_String_System_Func_System_IO_Stream_System_IO_Stream__System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync(System.String,System.Func{System.IO.Stream,System.IO.Stream},System.Threading.CancellationToken)
+  name.vb: VerifyTarStreamAsync(String, Func(Of Stream, Stream), CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync(string, System.Func<System.IO.Stream, System.IO.Stream>, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync(String, System.Func(Of System.IO.Stream, System.IO.Stream), System.Threading.CancellationToken)
+  nameWithType: ArchiveVerifier.VerifyTarStreamAsync(string, Func<Stream, Stream>, CancellationToken)
+  nameWithType.vb: ArchiveVerifier.VerifyTarStreamAsync(String, Func(Of Stream, Stream), CancellationToken)
 - uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync*
   name: VerifyTarStreamAsync
   href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyTarStreamAsync_
@@ -2176,15 +2514,15 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyTarStreamAsync
   nameWithType: ArchiveVerifier.VerifyTarStreamAsync
-- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync(System.String)
-  name: VerifyZipAsync(string)
-  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyZipAsync_System_String_
-  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync(System.String)
-  name.vb: VerifyZipAsync(String)
-  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync(string)
-  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync(String)
-  nameWithType: ArchiveVerifier.VerifyZipAsync(string)
-  nameWithType.vb: ArchiveVerifier.VerifyZipAsync(String)
+- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync(System.String,System.Threading.CancellationToken)
+  name: VerifyZipAsync(string, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyZipAsync_System_String_System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync(System.String,System.Threading.CancellationToken)
+  name.vb: VerifyZipAsync(String, CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync(string, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync(String, System.Threading.CancellationToken)
+  nameWithType: ArchiveVerifier.VerifyZipAsync(string, CancellationToken)
+  nameWithType.vb: ArchiveVerifier.VerifyZipAsync(String, CancellationToken)
 - uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync*
   name: VerifyZipAsync
   href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_VerifyZipAsync_
@@ -2192,12 +2530,107 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.VerifyZipAsync
   nameWithType: ArchiveVerifier.VerifyZipAsync
+- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.WalkTarAsync(System.IO.Stream,System.Threading.CancellationToken)
+  name: WalkTarAsync(Stream, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_WalkTarAsync_System_IO_Stream_System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveVerifier.WalkTarAsync(System.IO.Stream,System.Threading.CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.WalkTarAsync(System.IO.Stream, System.Threading.CancellationToken)
+  nameWithType: ArchiveVerifier.WalkTarAsync(Stream, CancellationToken)
+- uid: Wolfgang.LogCompressor.Service.ArchiveVerifier.WalkTarAsync*
+  name: WalkTarAsync
+  href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier_WalkTarAsync_
+  commentId: Overload:Wolfgang.LogCompressor.Service.ArchiveVerifier.WalkTarAsync
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier.WalkTarAsync
+  nameWithType: ArchiveVerifier.WalkTarAsync
 - uid: Wolfgang.LogCompressor.Service.ArchiveVerifier._logger
   name: _logger
   href: api/Wolfgang.LogCompressor.Service.ArchiveVerifier.html#Wolfgang_LogCompressor_Service_ArchiveVerifier__logger
   commentId: F:Wolfgang.LogCompressor.Service.ArchiveVerifier._logger
   fullName: Wolfgang.LogCompressor.Service.ArchiveVerifier._logger
   nameWithType: ArchiveVerifier._logger
+- uid: Wolfgang.LogCompressor.Service.ArchiveWorkFile
+  name: ArchiveWorkFile
+  href: api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html
+  commentId: T:Wolfgang.LogCompressor.Service.ArchiveWorkFile
+  fullName: Wolfgang.LogCompressor.Service.ArchiveWorkFile
+  nameWithType: ArchiveWorkFile
+- uid: Wolfgang.LogCompressor.Service.ArchiveWorkFile.DeleteQuietly(Wolfgang.LogCompressor.Abstraction.IFileSystem,Microsoft.Extensions.Logging.ILogger,System.String)
+  name: DeleteQuietly(IFileSystem, ILogger, string)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_DeleteQuietly_Wolfgang_LogCompressor_Abstraction_IFileSystem_Microsoft_Extensions_Logging_ILogger_System_String_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveWorkFile.DeleteQuietly(Wolfgang.LogCompressor.Abstraction.IFileSystem,Microsoft.Extensions.Logging.ILogger,System.String)
+  name.vb: DeleteQuietly(IFileSystem, ILogger, String)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveWorkFile.DeleteQuietly(Wolfgang.LogCompressor.Abstraction.IFileSystem, Microsoft.Extensions.Logging.ILogger, string)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveWorkFile.DeleteQuietly(Wolfgang.LogCompressor.Abstraction.IFileSystem, Microsoft.Extensions.Logging.ILogger, String)
+  nameWithType: ArchiveWorkFile.DeleteQuietly(IFileSystem, ILogger, string)
+  nameWithType.vb: ArchiveWorkFile.DeleteQuietly(IFileSystem, ILogger, String)
+- uid: Wolfgang.LogCompressor.Service.ArchiveWorkFile.DeleteQuietly*
+  name: DeleteQuietly
+  href: api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_DeleteQuietly_
+  commentId: Overload:Wolfgang.LogCompressor.Service.ArchiveWorkFile.DeleteQuietly
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.ArchiveWorkFile.DeleteQuietly
+  nameWithType: ArchiveWorkFile.DeleteQuietly
+- uid: Wolfgang.LogCompressor.Service.ArchiveWorkFile.FailedSuffix
+  name: FailedSuffix
+  href: api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_FailedSuffix
+  commentId: F:Wolfgang.LogCompressor.Service.ArchiveWorkFile.FailedSuffix
+  fullName: Wolfgang.LogCompressor.Service.ArchiveWorkFile.FailedSuffix
+  nameWithType: ArchiveWorkFile.FailedSuffix
+- uid: Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetFailedPath(System.String)
+  name: GetFailedPath(string)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_GetFailedPath_System_String_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetFailedPath(System.String)
+  name.vb: GetFailedPath(String)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetFailedPath(string)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetFailedPath(String)
+  nameWithType: ArchiveWorkFile.GetFailedPath(string)
+  nameWithType.vb: ArchiveWorkFile.GetFailedPath(String)
+- uid: Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetFailedPath*
+  name: GetFailedPath
+  href: api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_GetFailedPath_
+  commentId: Overload:Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetFailedPath
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetFailedPath
+  nameWithType: ArchiveWorkFile.GetFailedPath
+- uid: Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetPartialPath(System.String)
+  name: GetPartialPath(string)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_GetPartialPath_System_String_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetPartialPath(System.String)
+  name.vb: GetPartialPath(String)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetPartialPath(string)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetPartialPath(String)
+  nameWithType: ArchiveWorkFile.GetPartialPath(string)
+  nameWithType.vb: ArchiveWorkFile.GetPartialPath(String)
+- uid: Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetPartialPath*
+  name: GetPartialPath
+  href: api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_GetPartialPath_
+  commentId: Overload:Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetPartialPath
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.ArchiveWorkFile.GetPartialPath
+  nameWithType: ArchiveWorkFile.GetPartialPath
+- uid: Wolfgang.LogCompressor.Service.ArchiveWorkFile.IsWorkFile(System.String)
+  name: IsWorkFile(string)
+  href: api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_IsWorkFile_System_String_
+  commentId: M:Wolfgang.LogCompressor.Service.ArchiveWorkFile.IsWorkFile(System.String)
+  name.vb: IsWorkFile(String)
+  fullName: Wolfgang.LogCompressor.Service.ArchiveWorkFile.IsWorkFile(string)
+  fullName.vb: Wolfgang.LogCompressor.Service.ArchiveWorkFile.IsWorkFile(String)
+  nameWithType: ArchiveWorkFile.IsWorkFile(string)
+  nameWithType.vb: ArchiveWorkFile.IsWorkFile(String)
+- uid: Wolfgang.LogCompressor.Service.ArchiveWorkFile.IsWorkFile*
+  name: IsWorkFile
+  href: api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_IsWorkFile_
+  commentId: Overload:Wolfgang.LogCompressor.Service.ArchiveWorkFile.IsWorkFile
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.ArchiveWorkFile.IsWorkFile
+  nameWithType: ArchiveWorkFile.IsWorkFile
+- uid: Wolfgang.LogCompressor.Service.ArchiveWorkFile.PartialSuffix
+  name: PartialSuffix
+  href: api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_PartialSuffix
+  commentId: F:Wolfgang.LogCompressor.Service.ArchiveWorkFile.PartialSuffix
+  fullName: Wolfgang.LogCompressor.Service.ArchiveWorkFile.PartialSuffix
+  nameWithType: ArchiveWorkFile.PartialSuffix
 - uid: Wolfgang.LogCompressor.Service.BundleService
   name: BundleService
   href: api/Wolfgang.LogCompressor.Service.BundleService.html
@@ -2239,6 +2672,22 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.BundleService.CompressAndDeleteAsync
   nameWithType: BundleService.CompressAndDeleteAsync
+- uid: Wolfgang.LogCompressor.Service.BundleService.DeleteBundledSources(System.Collections.Generic.List{System.IO.FileInfo},System.String)
+  name: DeleteBundledSources(List<FileInfo>, string)
+  href: api/Wolfgang.LogCompressor.Service.BundleService.html#Wolfgang_LogCompressor_Service_BundleService_DeleteBundledSources_System_Collections_Generic_List_System_IO_FileInfo__System_String_
+  commentId: M:Wolfgang.LogCompressor.Service.BundleService.DeleteBundledSources(System.Collections.Generic.List{System.IO.FileInfo},System.String)
+  name.vb: DeleteBundledSources(List(Of FileInfo), String)
+  fullName: Wolfgang.LogCompressor.Service.BundleService.DeleteBundledSources(System.Collections.Generic.List<System.IO.FileInfo>, string)
+  fullName.vb: Wolfgang.LogCompressor.Service.BundleService.DeleteBundledSources(System.Collections.Generic.List(Of System.IO.FileInfo), String)
+  nameWithType: BundleService.DeleteBundledSources(List<FileInfo>, string)
+  nameWithType.vb: BundleService.DeleteBundledSources(List(Of FileInfo), String)
+- uid: Wolfgang.LogCompressor.Service.BundleService.DeleteBundledSources*
+  name: DeleteBundledSources
+  href: api/Wolfgang.LogCompressor.Service.BundleService.html#Wolfgang_LogCompressor_Service_BundleService_DeleteBundledSources_
+  commentId: Overload:Wolfgang.LogCompressor.Service.BundleService.DeleteBundledSources
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.BundleService.DeleteBundledSources
+  nameWithType: BundleService.DeleteBundledSources
 - uid: Wolfgang.LogCompressor.Service.BundleService.EnumerateSourceFiles(Wolfgang.LogCompressor.Model.CompressionOptions)
   name: EnumerateSourceFiles(CompressionOptions)
   href: api/Wolfgang.LogCompressor.Service.BundleService.html#Wolfgang_LogCompressor_Service_BundleService_EnumerateSourceFiles_Wolfgang_LogCompressor_Model_CompressionOptions_
@@ -2265,6 +2714,38 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.BundleService.ExecuteAsync
   nameWithType: BundleService.ExecuteAsync
+- uid: Wolfgang.LogCompressor.Service.BundleService.GetEntryName(System.String,System.Boolean,System.String)
+  name: GetEntryName(string, bool, string)
+  href: api/Wolfgang.LogCompressor.Service.BundleService.html#Wolfgang_LogCompressor_Service_BundleService_GetEntryName_System_String_System_Boolean_System_String_
+  commentId: M:Wolfgang.LogCompressor.Service.BundleService.GetEntryName(System.String,System.Boolean,System.String)
+  name.vb: GetEntryName(String, Boolean, String)
+  fullName: Wolfgang.LogCompressor.Service.BundleService.GetEntryName(string, bool, string)
+  fullName.vb: Wolfgang.LogCompressor.Service.BundleService.GetEntryName(String, Boolean, String)
+  nameWithType: BundleService.GetEntryName(string, bool, string)
+  nameWithType.vb: BundleService.GetEntryName(String, Boolean, String)
+- uid: Wolfgang.LogCompressor.Service.BundleService.GetEntryName*
+  name: GetEntryName
+  href: api/Wolfgang.LogCompressor.Service.BundleService.html#Wolfgang_LogCompressor_Service_BundleService_GetEntryName_
+  commentId: Overload:Wolfgang.LogCompressor.Service.BundleService.GetEntryName
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.BundleService.GetEntryName
+  nameWithType: BundleService.GetEntryName
+- uid: Wolfgang.LogCompressor.Service.BundleService.ResolveTarget(System.String,System.Boolean,System.String)
+  name: ResolveTarget(string, bool, string?)
+  href: api/Wolfgang.LogCompressor.Service.BundleService.html#Wolfgang_LogCompressor_Service_BundleService_ResolveTarget_System_String_System_Boolean_System_String_
+  commentId: M:Wolfgang.LogCompressor.Service.BundleService.ResolveTarget(System.String,System.Boolean,System.String)
+  name.vb: ResolveTarget(String, Boolean, String)
+  fullName: Wolfgang.LogCompressor.Service.BundleService.ResolveTarget(string, bool, string?)
+  fullName.vb: Wolfgang.LogCompressor.Service.BundleService.ResolveTarget(String, Boolean, String)
+  nameWithType: BundleService.ResolveTarget(string, bool, string?)
+  nameWithType.vb: BundleService.ResolveTarget(String, Boolean, String)
+- uid: Wolfgang.LogCompressor.Service.BundleService.ResolveTarget*
+  name: ResolveTarget
+  href: api/Wolfgang.LogCompressor.Service.BundleService.html#Wolfgang_LogCompressor_Service_BundleService_ResolveTarget_
+  commentId: Overload:Wolfgang.LogCompressor.Service.BundleService.ResolveTarget
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.BundleService.ResolveTarget
+  nameWithType: BundleService.ResolveTarget
 - uid: Wolfgang.LogCompressor.Service.BundleService._archiveVerifier
   name: _archiveVerifier
   href: api/Wolfgang.LogCompressor.Service.BundleService.html#Wolfgang_LogCompressor_Service_BundleService__archiveVerifier
@@ -2358,6 +2839,22 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.CompressService.CompressWithPolicyAsync
   nameWithType: CompressService.CompressWithPolicyAsync
+- uid: Wolfgang.LogCompressor.Service.CompressService.DeleteIfExists(System.String)
+  name: DeleteIfExists(string)
+  href: api/Wolfgang.LogCompressor.Service.CompressService.html#Wolfgang_LogCompressor_Service_CompressService_DeleteIfExists_System_String_
+  commentId: M:Wolfgang.LogCompressor.Service.CompressService.DeleteIfExists(System.String)
+  name.vb: DeleteIfExists(String)
+  fullName: Wolfgang.LogCompressor.Service.CompressService.DeleteIfExists(string)
+  fullName.vb: Wolfgang.LogCompressor.Service.CompressService.DeleteIfExists(String)
+  nameWithType: CompressService.DeleteIfExists(string)
+  nameWithType.vb: CompressService.DeleteIfExists(String)
+- uid: Wolfgang.LogCompressor.Service.CompressService.DeleteIfExists*
+  name: DeleteIfExists
+  href: api/Wolfgang.LogCompressor.Service.CompressService.html#Wolfgang_LogCompressor_Service_CompressService_DeleteIfExists_
+  commentId: Overload:Wolfgang.LogCompressor.Service.CompressService.DeleteIfExists
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.CompressService.DeleteIfExists
+  nameWithType: CompressService.DeleteIfExists
 - uid: Wolfgang.LogCompressor.Service.CompressService.EnumerateSourceFiles(Wolfgang.LogCompressor.Model.CompressionOptions)
   name: EnumerateSourceFiles(CompressionOptions)
   href: api/Wolfgang.LogCompressor.Service.CompressService.html#Wolfgang_LogCompressor_Service_CompressService_EnumerateSourceFiles_Wolfgang_LogCompressor_Model_CompressionOptions_
@@ -2741,6 +3238,19 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.Compression.Lz4CompressionStrategy.MapLevel
   nameWithType: Lz4CompressionStrategy.MapLevel
+- uid: Wolfgang.LogCompressor.Service.Compression.Lz4CompressionStrategy.NewEncoderSettings
+  name: NewEncoderSettings()
+  href: api/Wolfgang.LogCompressor.Service.Compression.Lz4CompressionStrategy.html#Wolfgang_LogCompressor_Service_Compression_Lz4CompressionStrategy_NewEncoderSettings
+  commentId: M:Wolfgang.LogCompressor.Service.Compression.Lz4CompressionStrategy.NewEncoderSettings
+  fullName: Wolfgang.LogCompressor.Service.Compression.Lz4CompressionStrategy.NewEncoderSettings()
+  nameWithType: Lz4CompressionStrategy.NewEncoderSettings()
+- uid: Wolfgang.LogCompressor.Service.Compression.Lz4CompressionStrategy.NewEncoderSettings*
+  name: NewEncoderSettings
+  href: api/Wolfgang.LogCompressor.Service.Compression.Lz4CompressionStrategy.html#Wolfgang_LogCompressor_Service_Compression_Lz4CompressionStrategy_NewEncoderSettings_
+  commentId: Overload:Wolfgang.LogCompressor.Service.Compression.Lz4CompressionStrategy.NewEncoderSettings
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.Compression.Lz4CompressionStrategy.NewEncoderSettings
+  nameWithType: Lz4CompressionStrategy.NewEncoderSettings
 - uid: Wolfgang.LogCompressor.Service.Compression.Lz4CompressionStrategy._level
   name: _level
   href: api/Wolfgang.LogCompressor.Service.Compression.Lz4CompressionStrategy.html#Wolfgang_LogCompressor_Service_Compression_Lz4CompressionStrategy__level
@@ -2932,6 +3442,19 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.Compression.ZstdCompressionStrategy.MapLevel
   nameWithType: ZstdCompressionStrategy.MapLevel
+- uid: Wolfgang.LogCompressor.Service.Compression.ZstdCompressionStrategy.NewCompressionStream(System.IO.Stream)
+  name: NewCompressionStream(Stream)
+  href: api/Wolfgang.LogCompressor.Service.Compression.ZstdCompressionStrategy.html#Wolfgang_LogCompressor_Service_Compression_ZstdCompressionStrategy_NewCompressionStream_System_IO_Stream_
+  commentId: M:Wolfgang.LogCompressor.Service.Compression.ZstdCompressionStrategy.NewCompressionStream(System.IO.Stream)
+  fullName: Wolfgang.LogCompressor.Service.Compression.ZstdCompressionStrategy.NewCompressionStream(System.IO.Stream)
+  nameWithType: ZstdCompressionStrategy.NewCompressionStream(Stream)
+- uid: Wolfgang.LogCompressor.Service.Compression.ZstdCompressionStrategy.NewCompressionStream*
+  name: NewCompressionStream
+  href: api/Wolfgang.LogCompressor.Service.Compression.ZstdCompressionStrategy.html#Wolfgang_LogCompressor_Service_Compression_ZstdCompressionStrategy_NewCompressionStream_
+  commentId: Overload:Wolfgang.LogCompressor.Service.Compression.ZstdCompressionStrategy.NewCompressionStream
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.Compression.ZstdCompressionStrategy.NewCompressionStream
+  nameWithType: ZstdCompressionStrategy.NewCompressionStream
 - uid: Wolfgang.LogCompressor.Service.Compression.ZstdCompressionStrategy._level
   name: _level
   href: api/Wolfgang.LogCompressor.Service.Compression.ZstdCompressionStrategy.html#Wolfgang_LogCompressor_Service_Compression_ZstdCompressionStrategy__level
@@ -3164,21 +3687,47 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.DecompressService.GetMatchedSuffixLength
   nameWithType: DecompressService.GetMatchedSuffixLength
+- uid: Wolfgang.LogCompressor.Service.DecompressService.IsArchiveFailure(System.Exception,Wolfgang.LogCompressor.Service.DecompressService.ArchiveKind)
+  name: IsArchiveFailure(Exception, ArchiveKind)
+  href: api/Wolfgang.LogCompressor.Service.DecompressService.html#Wolfgang_LogCompressor_Service_DecompressService_IsArchiveFailure_System_Exception_Wolfgang_LogCompressor_Service_DecompressService_ArchiveKind_
+  commentId: M:Wolfgang.LogCompressor.Service.DecompressService.IsArchiveFailure(System.Exception,Wolfgang.LogCompressor.Service.DecompressService.ArchiveKind)
+  fullName: Wolfgang.LogCompressor.Service.DecompressService.IsArchiveFailure(System.Exception, Wolfgang.LogCompressor.Service.DecompressService.ArchiveKind)
+  nameWithType: DecompressService.IsArchiveFailure(Exception, DecompressService.ArchiveKind)
+- uid: Wolfgang.LogCompressor.Service.DecompressService.IsArchiveFailure*
+  name: IsArchiveFailure
+  href: api/Wolfgang.LogCompressor.Service.DecompressService.html#Wolfgang_LogCompressor_Service_DecompressService_IsArchiveFailure_
+  commentId: Overload:Wolfgang.LogCompressor.Service.DecompressService.IsArchiveFailure
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.DecompressService.IsArchiveFailure
+  nameWithType: DecompressService.IsArchiveFailure
 - uid: Wolfgang.LogCompressor.Service.DecompressService.KnownSuffixes
   name: KnownSuffixes
   href: api/Wolfgang.LogCompressor.Service.DecompressService.html#Wolfgang_LogCompressor_Service_DecompressService_KnownSuffixes
   commentId: F:Wolfgang.LogCompressor.Service.DecompressService.KnownSuffixes
   fullName: Wolfgang.LogCompressor.Service.DecompressService.KnownSuffixes
   nameWithType: DecompressService.KnownSuffixes
-- uid: Wolfgang.LogCompressor.Service.DecompressService.ResolveDestination(System.String,System.String,Wolfgang.LogCompressor.Model.DecompressionOptions)
-  name: ResolveDestination(string, string, DecompressionOptions)
-  href: api/Wolfgang.LogCompressor.Service.DecompressService.html#Wolfgang_LogCompressor_Service_DecompressService_ResolveDestination_System_String_System_String_Wolfgang_LogCompressor_Model_DecompressionOptions_
-  commentId: M:Wolfgang.LogCompressor.Service.DecompressService.ResolveDestination(System.String,System.String,Wolfgang.LogCompressor.Model.DecompressionOptions)
-  name.vb: ResolveDestination(String, String, DecompressionOptions)
-  fullName: Wolfgang.LogCompressor.Service.DecompressService.ResolveDestination(string, string, Wolfgang.LogCompressor.Model.DecompressionOptions)
-  fullName.vb: Wolfgang.LogCompressor.Service.DecompressService.ResolveDestination(String, String, Wolfgang.LogCompressor.Model.DecompressionOptions)
-  nameWithType: DecompressService.ResolveDestination(string, string, DecompressionOptions)
-  nameWithType.vb: DecompressService.ResolveDestination(String, String, DecompressionOptions)
+- uid: Wolfgang.LogCompressor.Service.DecompressService.NewEntrySet
+  name: NewEntrySet()
+  href: api/Wolfgang.LogCompressor.Service.DecompressService.html#Wolfgang_LogCompressor_Service_DecompressService_NewEntrySet
+  commentId: M:Wolfgang.LogCompressor.Service.DecompressService.NewEntrySet
+  fullName: Wolfgang.LogCompressor.Service.DecompressService.NewEntrySet()
+  nameWithType: DecompressService.NewEntrySet()
+- uid: Wolfgang.LogCompressor.Service.DecompressService.NewEntrySet*
+  name: NewEntrySet
+  href: api/Wolfgang.LogCompressor.Service.DecompressService.html#Wolfgang_LogCompressor_Service_DecompressService_NewEntrySet_
+  commentId: Overload:Wolfgang.LogCompressor.Service.DecompressService.NewEntrySet
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.DecompressService.NewEntrySet
+  nameWithType: DecompressService.NewEntrySet
+- uid: Wolfgang.LogCompressor.Service.DecompressService.ResolveDestination(System.String,System.String,Wolfgang.LogCompressor.Model.DecompressionOptions,System.Collections.Generic.ISet{System.String})
+  name: ResolveDestination(string, string, DecompressionOptions, ISet<string>?)
+  href: api/Wolfgang.LogCompressor.Service.DecompressService.html#Wolfgang_LogCompressor_Service_DecompressService_ResolveDestination_System_String_System_String_Wolfgang_LogCompressor_Model_DecompressionOptions_System_Collections_Generic_ISet_System_String__
+  commentId: M:Wolfgang.LogCompressor.Service.DecompressService.ResolveDestination(System.String,System.String,Wolfgang.LogCompressor.Model.DecompressionOptions,System.Collections.Generic.ISet{System.String})
+  name.vb: ResolveDestination(String, String, DecompressionOptions, ISet(Of String))
+  fullName: Wolfgang.LogCompressor.Service.DecompressService.ResolveDestination(string, string, Wolfgang.LogCompressor.Model.DecompressionOptions, System.Collections.Generic.ISet<string>?)
+  fullName.vb: Wolfgang.LogCompressor.Service.DecompressService.ResolveDestination(String, String, Wolfgang.LogCompressor.Model.DecompressionOptions, System.Collections.Generic.ISet(Of String))
+  nameWithType: DecompressService.ResolveDestination(string, string, DecompressionOptions, ISet<string>?)
+  nameWithType.vb: DecompressService.ResolveDestination(String, String, DecompressionOptions, ISet(Of String))
 - uid: Wolfgang.LogCompressor.Service.DecompressService.ResolveDestination*
   name: ResolveDestination
   href: api/Wolfgang.LogCompressor.Service.DecompressService.html#Wolfgang_LogCompressor_Service_DecompressService_ResolveDestination_
@@ -3202,15 +3751,15 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.DecompressService.SniffKindAsync
   nameWithType: DecompressService.SniffKindAsync
-- uid: Wolfgang.LogCompressor.Service.DecompressService.WriteEntryAsync(System.IO.Stream,System.String,System.Threading.CancellationToken)
-  name: WriteEntryAsync(Stream, string, CancellationToken)
-  href: api/Wolfgang.LogCompressor.Service.DecompressService.html#Wolfgang_LogCompressor_Service_DecompressService_WriteEntryAsync_System_IO_Stream_System_String_System_Threading_CancellationToken_
-  commentId: M:Wolfgang.LogCompressor.Service.DecompressService.WriteEntryAsync(System.IO.Stream,System.String,System.Threading.CancellationToken)
-  name.vb: WriteEntryAsync(Stream, String, CancellationToken)
-  fullName: Wolfgang.LogCompressor.Service.DecompressService.WriteEntryAsync(System.IO.Stream, string, System.Threading.CancellationToken)
-  fullName.vb: Wolfgang.LogCompressor.Service.DecompressService.WriteEntryAsync(System.IO.Stream, String, System.Threading.CancellationToken)
-  nameWithType: DecompressService.WriteEntryAsync(Stream, string, CancellationToken)
-  nameWithType.vb: DecompressService.WriteEntryAsync(Stream, String, CancellationToken)
+- uid: Wolfgang.LogCompressor.Service.DecompressService.WriteEntryAsync(System.IO.Stream,System.String,System.Boolean,System.Threading.CancellationToken)
+  name: WriteEntryAsync(Stream, string, bool, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.DecompressService.html#Wolfgang_LogCompressor_Service_DecompressService_WriteEntryAsync_System_IO_Stream_System_String_System_Boolean_System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.DecompressService.WriteEntryAsync(System.IO.Stream,System.String,System.Boolean,System.Threading.CancellationToken)
+  name.vb: WriteEntryAsync(Stream, String, Boolean, CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.DecompressService.WriteEntryAsync(System.IO.Stream, string, bool, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.DecompressService.WriteEntryAsync(System.IO.Stream, String, Boolean, System.Threading.CancellationToken)
+  nameWithType: DecompressService.WriteEntryAsync(Stream, string, bool, CancellationToken)
+  nameWithType.vb: DecompressService.WriteEntryAsync(Stream, String, Boolean, CancellationToken)
 - uid: Wolfgang.LogCompressor.Service.DecompressService.WriteEntryAsync*
   name: WriteEntryAsync
   href: api/Wolfgang.LogCompressor.Service.DecompressService.html#Wolfgang_LogCompressor_Service_DecompressService_WriteEntryAsync_
@@ -3470,6 +4019,22 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.FileSystemWrapper.GetFileInfo
   nameWithType: FileSystemWrapper.GetFileInfo
+- uid: Wolfgang.LogCompressor.Service.FileSystemWrapper.MoveFile(System.String,System.String,System.Boolean)
+  name: MoveFile(string, string, bool)
+  href: api/Wolfgang.LogCompressor.Service.FileSystemWrapper.html#Wolfgang_LogCompressor_Service_FileSystemWrapper_MoveFile_System_String_System_String_System_Boolean_
+  commentId: M:Wolfgang.LogCompressor.Service.FileSystemWrapper.MoveFile(System.String,System.String,System.Boolean)
+  name.vb: MoveFile(String, String, Boolean)
+  fullName: Wolfgang.LogCompressor.Service.FileSystemWrapper.MoveFile(string, string, bool)
+  fullName.vb: Wolfgang.LogCompressor.Service.FileSystemWrapper.MoveFile(String, String, Boolean)
+  nameWithType: FileSystemWrapper.MoveFile(string, string, bool)
+  nameWithType.vb: FileSystemWrapper.MoveFile(String, String, Boolean)
+- uid: Wolfgang.LogCompressor.Service.FileSystemWrapper.MoveFile*
+  name: MoveFile
+  href: api/Wolfgang.LogCompressor.Service.FileSystemWrapper.html#Wolfgang_LogCompressor_Service_FileSystemWrapper_MoveFile_
+  commentId: Overload:Wolfgang.LogCompressor.Service.FileSystemWrapper.MoveFile
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.FileSystemWrapper.MoveFile
+  nameWithType: FileSystemWrapper.MoveFile
 - uid: Wolfgang.LogCompressor.Service.FileSystemWrapper.OpenRead(System.String)
   name: OpenRead(string)
   href: api/Wolfgang.LogCompressor.Service.FileSystemWrapper.html#Wolfgang_LogCompressor_Service_FileSystemWrapper_OpenRead_System_String_
@@ -3486,6 +4051,530 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.FileSystemWrapper.OpenRead
   nameWithType: FileSystemWrapper.OpenRead
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream
+  name: GZipTrailerCheckingStream
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html
+  commentId: T:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream
+  nameWithType: GZipTrailerCheckingStream
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.#ctor(System.IO.Stream)
+  name: GZipTrailerCheckingStream(Stream)
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream__ctor_System_IO_Stream_
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.#ctor(System.IO.Stream)
+  name.vb: New(Stream)
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.GZipTrailerCheckingStream(System.IO.Stream)
+  fullName.vb: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.New(System.IO.Stream)
+  nameWithType: GZipTrailerCheckingStream.GZipTrailerCheckingStream(Stream)
+  nameWithType.vb: GZipTrailerCheckingStream.New(Stream)
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.#ctor*
+  name: GZipTrailerCheckingStream
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream__ctor_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.GZipTrailerCheckingStream
+  fullName.vb: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.New
+  nameWithType: GZipTrailerCheckingStream.GZipTrailerCheckingStream
+  nameWithType.vb: GZipTrailerCheckingStream.New
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanRead
+  name: CanRead
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_CanRead
+  commentId: P:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanRead
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanRead
+  nameWithType: GZipTrailerCheckingStream.CanRead
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanRead*
+  name: CanRead
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_CanRead_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanRead
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanRead
+  nameWithType: GZipTrailerCheckingStream.CanRead
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanSeek
+  name: CanSeek
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_CanSeek
+  commentId: P:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanSeek
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanSeek
+  nameWithType: GZipTrailerCheckingStream.CanSeek
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanSeek*
+  name: CanSeek
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_CanSeek_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanSeek
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanSeek
+  nameWithType: GZipTrailerCheckingStream.CanSeek
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanWrite
+  name: CanWrite
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_CanWrite
+  commentId: P:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanWrite
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanWrite
+  nameWithType: GZipTrailerCheckingStream.CanWrite
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanWrite*
+  name: CanWrite
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_CanWrite_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanWrite
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CanWrite
+  nameWithType: GZipTrailerCheckingStream.CanWrite
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CheckTrailer
+  name: CheckTrailer()
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_CheckTrailer
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CheckTrailer
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CheckTrailer()
+  nameWithType: GZipTrailerCheckingStream.CheckTrailer()
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CheckTrailer*
+  name: CheckTrailer
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_CheckTrailer_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CheckTrailer
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.CheckTrailer
+  nameWithType: GZipTrailerCheckingStream.CheckTrailer
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Dispose(System.Boolean)
+  name: Dispose(bool)
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Dispose_System_Boolean_
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Dispose(System.Boolean)
+  name.vb: Dispose(Boolean)
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Dispose(bool)
+  fullName.vb: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Dispose(Boolean)
+  nameWithType: GZipTrailerCheckingStream.Dispose(bool)
+  nameWithType.vb: GZipTrailerCheckingStream.Dispose(Boolean)
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Dispose*
+  name: Dispose
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Dispose_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Dispose
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Dispose
+  nameWithType: GZipTrailerCheckingStream.Dispose
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Flush
+  name: Flush()
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Flush
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Flush
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Flush()
+  nameWithType: GZipTrailerCheckingStream.Flush()
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Flush*
+  name: Flush
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Flush_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Flush
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Flush
+  nameWithType: GZipTrailerCheckingStream.Flush
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Length
+  name: Length
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Length
+  commentId: P:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Length
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Length
+  nameWithType: GZipTrailerCheckingStream.Length
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Length*
+  name: Length
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Length_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Length
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Length
+  nameWithType: GZipTrailerCheckingStream.Length
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.MinimumGZipLength
+  name: MinimumGZipLength
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_MinimumGZipLength
+  commentId: F:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.MinimumGZipLength
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.MinimumGZipLength
+  nameWithType: GZipTrailerCheckingStream.MinimumGZipLength
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Position
+  name: Position
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Position
+  commentId: P:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Position
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Position
+  nameWithType: GZipTrailerCheckingStream.Position
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Position*
+  name: Position
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Position_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Position
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Position
+  nameWithType: GZipTrailerCheckingStream.Position
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Read(System.Byte[],System.Int32,System.Int32)
+  name: Read(byte[], int, int)
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Read_System_Byte___System_Int32_System_Int32_
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Read(System.Byte[],System.Int32,System.Int32)
+  name.vb: Read(Byte(), Integer, Integer)
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Read(byte[], int, int)
+  fullName.vb: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Read(Byte(), Integer, Integer)
+  nameWithType: GZipTrailerCheckingStream.Read(byte[], int, int)
+  nameWithType.vb: GZipTrailerCheckingStream.Read(Byte(), Integer, Integer)
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Read(System.Span{System.Byte})
+  name: Read(Span<byte>)
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Read_System_Span_System_Byte__
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Read(System.Span{System.Byte})
+  name.vb: Read(Span(Of Byte))
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Read(System.Span<byte>)
+  fullName.vb: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Read(System.Span(Of Byte))
+  nameWithType: GZipTrailerCheckingStream.Read(Span<byte>)
+  nameWithType.vb: GZipTrailerCheckingStream.Read(Span(Of Byte))
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Read*
+  name: Read
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Read_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Read
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Read
+  nameWithType: GZipTrailerCheckingStream.Read
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.ReadAsync(System.Byte[],System.Int32,System.Int32,System.Threading.CancellationToken)
+  name: ReadAsync(byte[], int, int, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_ReadAsync_System_Byte___System_Int32_System_Int32_System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.ReadAsync(System.Byte[],System.Int32,System.Int32,System.Threading.CancellationToken)
+  name.vb: ReadAsync(Byte(), Integer, Integer, CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.ReadAsync(byte[], int, int, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.ReadAsync(Byte(), Integer, Integer, System.Threading.CancellationToken)
+  nameWithType: GZipTrailerCheckingStream.ReadAsync(byte[], int, int, CancellationToken)
+  nameWithType.vb: GZipTrailerCheckingStream.ReadAsync(Byte(), Integer, Integer, CancellationToken)
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.ReadAsync(System.Memory{System.Byte},System.Threading.CancellationToken)
+  name: ReadAsync(Memory<byte>, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_ReadAsync_System_Memory_System_Byte__System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.ReadAsync(System.Memory{System.Byte},System.Threading.CancellationToken)
+  name.vb: ReadAsync(Memory(Of Byte), CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.ReadAsync(System.Memory<byte>, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.ReadAsync(System.Memory(Of Byte), System.Threading.CancellationToken)
+  nameWithType: GZipTrailerCheckingStream.ReadAsync(Memory<byte>, CancellationToken)
+  nameWithType.vb: GZipTrailerCheckingStream.ReadAsync(Memory(Of Byte), CancellationToken)
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.ReadAsync*
+  name: ReadAsync
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_ReadAsync_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.ReadAsync
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.ReadAsync
+  nameWithType: GZipTrailerCheckingStream.ReadAsync
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Record(System.ReadOnlySpan{System.Byte},System.Int32)
+  name: Record(ReadOnlySpan<byte>, int)
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Record_System_ReadOnlySpan_System_Byte__System_Int32_
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Record(System.ReadOnlySpan{System.Byte},System.Int32)
+  name.vb: Record(ReadOnlySpan(Of Byte), Integer)
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Record(System.ReadOnlySpan<byte>, int)
+  fullName.vb: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Record(System.ReadOnlySpan(Of Byte), Integer)
+  nameWithType: GZipTrailerCheckingStream.Record(ReadOnlySpan<byte>, int)
+  nameWithType.vb: GZipTrailerCheckingStream.Record(ReadOnlySpan(Of Byte), Integer)
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Record*
+  name: Record
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Record_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Record
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Record
+  nameWithType: GZipTrailerCheckingStream.Record
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Seek(System.Int64,System.IO.SeekOrigin)
+  name: Seek(long, SeekOrigin)
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Seek_System_Int64_System_IO_SeekOrigin_
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Seek(System.Int64,System.IO.SeekOrigin)
+  name.vb: Seek(Long, SeekOrigin)
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Seek(long, System.IO.SeekOrigin)
+  fullName.vb: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Seek(Long, System.IO.SeekOrigin)
+  nameWithType: GZipTrailerCheckingStream.Seek(long, SeekOrigin)
+  nameWithType.vb: GZipTrailerCheckingStream.Seek(Long, SeekOrigin)
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Seek*
+  name: Seek
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Seek_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Seek
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Seek
+  nameWithType: GZipTrailerCheckingStream.Seek
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.SetLength(System.Int64)
+  name: SetLength(long)
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_SetLength_System_Int64_
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.SetLength(System.Int64)
+  name.vb: SetLength(Long)
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.SetLength(long)
+  fullName.vb: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.SetLength(Long)
+  nameWithType: GZipTrailerCheckingStream.SetLength(long)
+  nameWithType.vb: GZipTrailerCheckingStream.SetLength(Long)
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.SetLength*
+  name: SetLength
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_SetLength_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.SetLength
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.SetLength
+  nameWithType: GZipTrailerCheckingStream.SetLength
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Write(System.Byte[],System.Int32,System.Int32)
+  name: Write(byte[], int, int)
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Write_System_Byte___System_Int32_System_Int32_
+  commentId: M:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Write(System.Byte[],System.Int32,System.Int32)
+  name.vb: Write(Byte(), Integer, Integer)
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Write(byte[], int, int)
+  fullName.vb: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Write(Byte(), Integer, Integer)
+  nameWithType: GZipTrailerCheckingStream.Write(byte[], int, int)
+  nameWithType.vb: GZipTrailerCheckingStream.Write(Byte(), Integer, Integer)
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Write*
+  name: Write
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream_Write_
+  commentId: Overload:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Write
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.Write
+  nameWithType: GZipTrailerCheckingStream.Write
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._archive
+  name: _archive
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream__archive
+  commentId: F:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._archive
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._archive
+  nameWithType: GZipTrailerCheckingStream._archive
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._checked
+  name: _checked
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream__checked
+  commentId: F:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._checked
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._checked
+  nameWithType: GZipTrailerCheckingStream._checked
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._count
+  name: _count
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream__count
+  commentId: F:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._count
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._count
+  nameWithType: GZipTrailerCheckingStream._count
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._crc
+  name: _crc
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream__crc
+  commentId: F:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._crc
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._crc
+  nameWithType: GZipTrailerCheckingStream._crc
+- uid: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._gzip
+  name: _gzip
+  href: api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html#Wolfgang_LogCompressor_Service_GZipTrailerCheckingStream__gzip
+  commentId: F:Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._gzip
+  fullName: Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream._gzip
+  nameWithType: GZipTrailerCheckingStream._gzip
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream
+  name: HashingReadStream
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html
+  commentId: T:Wolfgang.LogCompressor.Service.HashingReadStream
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream
+  nameWithType: HashingReadStream
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.#ctor(System.IO.Stream,System.IO.Hashing.Crc32)
+  name: HashingReadStream(Stream, Crc32)
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream__ctor_System_IO_Stream_System_IO_Hashing_Crc32_
+  commentId: M:Wolfgang.LogCompressor.Service.HashingReadStream.#ctor(System.IO.Stream,System.IO.Hashing.Crc32)
+  name.vb: New(Stream, Crc32)
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.HashingReadStream(System.IO.Stream, System.IO.Hashing.Crc32)
+  fullName.vb: Wolfgang.LogCompressor.Service.HashingReadStream.New(System.IO.Stream, System.IO.Hashing.Crc32)
+  nameWithType: HashingReadStream.HashingReadStream(Stream, Crc32)
+  nameWithType.vb: HashingReadStream.New(Stream, Crc32)
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.#ctor*
+  name: HashingReadStream
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream__ctor_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.HashingReadStream
+  fullName.vb: Wolfgang.LogCompressor.Service.HashingReadStream.New
+  nameWithType: HashingReadStream.HashingReadStream
+  nameWithType.vb: HashingReadStream.New
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.BytesRead
+  name: BytesRead
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_BytesRead
+  commentId: P:Wolfgang.LogCompressor.Service.HashingReadStream.BytesRead
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.BytesRead
+  nameWithType: HashingReadStream.BytesRead
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.BytesRead*
+  name: BytesRead
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_BytesRead_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.BytesRead
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.BytesRead
+  nameWithType: HashingReadStream.BytesRead
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.CanRead
+  name: CanRead
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_CanRead
+  commentId: P:Wolfgang.LogCompressor.Service.HashingReadStream.CanRead
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.CanRead
+  nameWithType: HashingReadStream.CanRead
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.CanRead*
+  name: CanRead
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_CanRead_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.CanRead
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.CanRead
+  nameWithType: HashingReadStream.CanRead
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.CanSeek
+  name: CanSeek
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_CanSeek
+  commentId: P:Wolfgang.LogCompressor.Service.HashingReadStream.CanSeek
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.CanSeek
+  nameWithType: HashingReadStream.CanSeek
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.CanSeek*
+  name: CanSeek
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_CanSeek_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.CanSeek
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.CanSeek
+  nameWithType: HashingReadStream.CanSeek
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.CanWrite
+  name: CanWrite
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_CanWrite
+  commentId: P:Wolfgang.LogCompressor.Service.HashingReadStream.CanWrite
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.CanWrite
+  nameWithType: HashingReadStream.CanWrite
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.CanWrite*
+  name: CanWrite
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_CanWrite_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.CanWrite
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.CanWrite
+  nameWithType: HashingReadStream.CanWrite
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Flush
+  name: Flush()
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Flush
+  commentId: M:Wolfgang.LogCompressor.Service.HashingReadStream.Flush
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Flush()
+  nameWithType: HashingReadStream.Flush()
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Flush*
+  name: Flush
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Flush_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.Flush
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Flush
+  nameWithType: HashingReadStream.Flush
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Length
+  name: Length
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Length
+  commentId: P:Wolfgang.LogCompressor.Service.HashingReadStream.Length
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Length
+  nameWithType: HashingReadStream.Length
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Length*
+  name: Length
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Length_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.Length
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Length
+  nameWithType: HashingReadStream.Length
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Position
+  name: Position
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Position
+  commentId: P:Wolfgang.LogCompressor.Service.HashingReadStream.Position
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Position
+  nameWithType: HashingReadStream.Position
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Position*
+  name: Position
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Position_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.Position
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Position
+  nameWithType: HashingReadStream.Position
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Read(System.Byte[],System.Int32,System.Int32)
+  name: Read(byte[], int, int)
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Read_System_Byte___System_Int32_System_Int32_
+  commentId: M:Wolfgang.LogCompressor.Service.HashingReadStream.Read(System.Byte[],System.Int32,System.Int32)
+  name.vb: Read(Byte(), Integer, Integer)
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Read(byte[], int, int)
+  fullName.vb: Wolfgang.LogCompressor.Service.HashingReadStream.Read(Byte(), Integer, Integer)
+  nameWithType: HashingReadStream.Read(byte[], int, int)
+  nameWithType.vb: HashingReadStream.Read(Byte(), Integer, Integer)
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Read(System.Span{System.Byte})
+  name: Read(Span<byte>)
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Read_System_Span_System_Byte__
+  commentId: M:Wolfgang.LogCompressor.Service.HashingReadStream.Read(System.Span{System.Byte})
+  name.vb: Read(Span(Of Byte))
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Read(System.Span<byte>)
+  fullName.vb: Wolfgang.LogCompressor.Service.HashingReadStream.Read(System.Span(Of Byte))
+  nameWithType: HashingReadStream.Read(Span<byte>)
+  nameWithType.vb: HashingReadStream.Read(Span(Of Byte))
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Read*
+  name: Read
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Read_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.Read
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Read
+  nameWithType: HashingReadStream.Read
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.ReadAsync(System.Byte[],System.Int32,System.Int32,System.Threading.CancellationToken)
+  name: ReadAsync(byte[], int, int, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_ReadAsync_System_Byte___System_Int32_System_Int32_System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.HashingReadStream.ReadAsync(System.Byte[],System.Int32,System.Int32,System.Threading.CancellationToken)
+  name.vb: ReadAsync(Byte(), Integer, Integer, CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.ReadAsync(byte[], int, int, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.HashingReadStream.ReadAsync(Byte(), Integer, Integer, System.Threading.CancellationToken)
+  nameWithType: HashingReadStream.ReadAsync(byte[], int, int, CancellationToken)
+  nameWithType.vb: HashingReadStream.ReadAsync(Byte(), Integer, Integer, CancellationToken)
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.ReadAsync(System.Memory{System.Byte},System.Threading.CancellationToken)
+  name: ReadAsync(Memory<byte>, CancellationToken)
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_ReadAsync_System_Memory_System_Byte__System_Threading_CancellationToken_
+  commentId: M:Wolfgang.LogCompressor.Service.HashingReadStream.ReadAsync(System.Memory{System.Byte},System.Threading.CancellationToken)
+  name.vb: ReadAsync(Memory(Of Byte), CancellationToken)
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.ReadAsync(System.Memory<byte>, System.Threading.CancellationToken)
+  fullName.vb: Wolfgang.LogCompressor.Service.HashingReadStream.ReadAsync(System.Memory(Of Byte), System.Threading.CancellationToken)
+  nameWithType: HashingReadStream.ReadAsync(Memory<byte>, CancellationToken)
+  nameWithType.vb: HashingReadStream.ReadAsync(Memory(Of Byte), CancellationToken)
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.ReadAsync*
+  name: ReadAsync
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_ReadAsync_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.ReadAsync
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.ReadAsync
+  nameWithType: HashingReadStream.ReadAsync
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Record(System.ReadOnlySpan{System.Byte})
+  name: Record(ReadOnlySpan<byte>)
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Record_System_ReadOnlySpan_System_Byte__
+  commentId: M:Wolfgang.LogCompressor.Service.HashingReadStream.Record(System.ReadOnlySpan{System.Byte})
+  name.vb: Record(ReadOnlySpan(Of Byte))
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Record(System.ReadOnlySpan<byte>)
+  fullName.vb: Wolfgang.LogCompressor.Service.HashingReadStream.Record(System.ReadOnlySpan(Of Byte))
+  nameWithType: HashingReadStream.Record(ReadOnlySpan<byte>)
+  nameWithType.vb: HashingReadStream.Record(ReadOnlySpan(Of Byte))
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Record*
+  name: Record
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Record_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.Record
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Record
+  nameWithType: HashingReadStream.Record
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Seek(System.Int64,System.IO.SeekOrigin)
+  name: Seek(long, SeekOrigin)
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Seek_System_Int64_System_IO_SeekOrigin_
+  commentId: M:Wolfgang.LogCompressor.Service.HashingReadStream.Seek(System.Int64,System.IO.SeekOrigin)
+  name.vb: Seek(Long, SeekOrigin)
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Seek(long, System.IO.SeekOrigin)
+  fullName.vb: Wolfgang.LogCompressor.Service.HashingReadStream.Seek(Long, System.IO.SeekOrigin)
+  nameWithType: HashingReadStream.Seek(long, SeekOrigin)
+  nameWithType.vb: HashingReadStream.Seek(Long, SeekOrigin)
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Seek*
+  name: Seek
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Seek_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.Seek
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Seek
+  nameWithType: HashingReadStream.Seek
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.SetLength(System.Int64)
+  name: SetLength(long)
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_SetLength_System_Int64_
+  commentId: M:Wolfgang.LogCompressor.Service.HashingReadStream.SetLength(System.Int64)
+  name.vb: SetLength(Long)
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.SetLength(long)
+  fullName.vb: Wolfgang.LogCompressor.Service.HashingReadStream.SetLength(Long)
+  nameWithType: HashingReadStream.SetLength(long)
+  nameWithType.vb: HashingReadStream.SetLength(Long)
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.SetLength*
+  name: SetLength
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_SetLength_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.SetLength
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.SetLength
+  nameWithType: HashingReadStream.SetLength
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Write(System.Byte[],System.Int32,System.Int32)
+  name: Write(byte[], int, int)
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Write_System_Byte___System_Int32_System_Int32_
+  commentId: M:Wolfgang.LogCompressor.Service.HashingReadStream.Write(System.Byte[],System.Int32,System.Int32)
+  name.vb: Write(Byte(), Integer, Integer)
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Write(byte[], int, int)
+  fullName.vb: Wolfgang.LogCompressor.Service.HashingReadStream.Write(Byte(), Integer, Integer)
+  nameWithType: HashingReadStream.Write(byte[], int, int)
+  nameWithType.vb: HashingReadStream.Write(Byte(), Integer, Integer)
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream.Write*
+  name: Write
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream_Write_
+  commentId: Overload:Wolfgang.LogCompressor.Service.HashingReadStream.Write
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream.Write
+  nameWithType: HashingReadStream.Write
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream._crc
+  name: _crc
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream__crc
+  commentId: F:Wolfgang.LogCompressor.Service.HashingReadStream._crc
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream._crc
+  nameWithType: HashingReadStream._crc
+- uid: Wolfgang.LogCompressor.Service.HashingReadStream._inner
+  name: _inner
+  href: api/Wolfgang.LogCompressor.Service.HashingReadStream.html#Wolfgang_LogCompressor_Service_HashingReadStream__inner
+  commentId: F:Wolfgang.LogCompressor.Service.HashingReadStream._inner
+  fullName: Wolfgang.LogCompressor.Service.HashingReadStream._inner
+  nameWithType: HashingReadStream._inner
 - uid: Wolfgang.LogCompressor.Service.ProcessLock
   name: ProcessLock
   href: api/Wolfgang.LogCompressor.Service.ProcessLock.html
@@ -3501,6 +4590,15 @@ references:
   fullName.vb: Wolfgang.LogCompressor.Service.ProcessLock.New(String, Microsoft.Extensions.Logging.ILogger)
   nameWithType: ProcessLock.ProcessLock(string, ILogger)
   nameWithType.vb: ProcessLock.New(String, ILogger)
+- uid: Wolfgang.LogCompressor.Service.ProcessLock.#ctor(System.String,Microsoft.Extensions.Logging.ILogger,System.Boolean)
+  name: ProcessLock(string, ILogger, bool)
+  href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock__ctor_System_String_Microsoft_Extensions_Logging_ILogger_System_Boolean_
+  commentId: M:Wolfgang.LogCompressor.Service.ProcessLock.#ctor(System.String,Microsoft.Extensions.Logging.ILogger,System.Boolean)
+  name.vb: New(String, ILogger, Boolean)
+  fullName: Wolfgang.LogCompressor.Service.ProcessLock.ProcessLock(string, Microsoft.Extensions.Logging.ILogger, bool)
+  fullName.vb: Wolfgang.LogCompressor.Service.ProcessLock.New(String, Microsoft.Extensions.Logging.ILogger, Boolean)
+  nameWithType: ProcessLock.ProcessLock(string, ILogger, bool)
+  nameWithType.vb: ProcessLock.New(String, ILogger, Boolean)
 - uid: Wolfgang.LogCompressor.Service.ProcessLock.#ctor*
   name: ProcessLock
   href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock__ctor_
@@ -3524,6 +4622,45 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.ProcessLock.Dispose
   nameWithType: ProcessLock.Dispose
+- uid: Wolfgang.LogCompressor.Service.ProcessLock.Fail(Wolfgang.LogCompressor.Service.ProcessLockFailure,System.Exception)
+  name: Fail(ProcessLockFailure, Exception)
+  href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock_Fail_Wolfgang_LogCompressor_Service_ProcessLockFailure_System_Exception_
+  commentId: M:Wolfgang.LogCompressor.Service.ProcessLock.Fail(Wolfgang.LogCompressor.Service.ProcessLockFailure,System.Exception)
+  fullName: Wolfgang.LogCompressor.Service.ProcessLock.Fail(Wolfgang.LogCompressor.Service.ProcessLockFailure, System.Exception)
+  nameWithType: ProcessLock.Fail(ProcessLockFailure, Exception)
+- uid: Wolfgang.LogCompressor.Service.ProcessLock.Fail*
+  name: Fail
+  href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock_Fail_
+  commentId: Overload:Wolfgang.LogCompressor.Service.ProcessLock.Fail
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.ProcessLock.Fail
+  nameWithType: ProcessLock.Fail
+- uid: Wolfgang.LogCompressor.Service.ProcessLock.Failure
+  name: Failure
+  href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock_Failure
+  commentId: P:Wolfgang.LogCompressor.Service.ProcessLock.Failure
+  fullName: Wolfgang.LogCompressor.Service.ProcessLock.Failure
+  nameWithType: ProcessLock.Failure
+- uid: Wolfgang.LogCompressor.Service.ProcessLock.Failure*
+  name: Failure
+  href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock_Failure_
+  commentId: Overload:Wolfgang.LogCompressor.Service.ProcessLock.Failure
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.ProcessLock.Failure
+  nameWithType: ProcessLock.Failure
+- uid: Wolfgang.LogCompressor.Service.ProcessLock.FailureMessage
+  name: FailureMessage
+  href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock_FailureMessage
+  commentId: P:Wolfgang.LogCompressor.Service.ProcessLock.FailureMessage
+  fullName: Wolfgang.LogCompressor.Service.ProcessLock.FailureMessage
+  nameWithType: ProcessLock.FailureMessage
+- uid: Wolfgang.LogCompressor.Service.ProcessLock.FailureMessage*
+  name: FailureMessage
+  href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock_FailureMessage_
+  commentId: Overload:Wolfgang.LogCompressor.Service.ProcessLock.FailureMessage
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.ProcessLock.FailureMessage
+  nameWithType: ProcessLock.FailureMessage
 - uid: Wolfgang.LogCompressor.Service.ProcessLock.IsLockFile(System.String)
   name: IsLockFile(string)
   href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock_IsLockFile_System_String_
@@ -3562,6 +4699,19 @@ references:
   commentId: F:Wolfgang.LogCompressor.Service.ProcessLock.LockFileName
   fullName: Wolfgang.LogCompressor.Service.ProcessLock.LockFileName
   nameWithType: ProcessLock.LockFileName
+- uid: Wolfgang.LogCompressor.Service.ProcessLock.LockFilePath
+  name: LockFilePath
+  href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock_LockFilePath
+  commentId: P:Wolfgang.LogCompressor.Service.ProcessLock.LockFilePath
+  fullName: Wolfgang.LogCompressor.Service.ProcessLock.LockFilePath
+  nameWithType: ProcessLock.LockFilePath
+- uid: Wolfgang.LogCompressor.Service.ProcessLock.LockFilePath*
+  name: LockFilePath
+  href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock_LockFilePath_
+  commentId: Overload:Wolfgang.LogCompressor.Service.ProcessLock.LockFilePath
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.ProcessLock.LockFilePath
+  nameWithType: ProcessLock.LockFilePath
 - uid: Wolfgang.LogCompressor.Service.ProcessLock.TryAcquire
   name: TryAcquire()
   href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock_TryAcquire
@@ -3619,6 +4769,42 @@ references:
   commentId: F:Wolfgang.LogCompressor.Service.ProcessLock._logger
   fullName: Wolfgang.LogCompressor.Service.ProcessLock._logger
   nameWithType: ProcessLock._logger
+- uid: Wolfgang.LogCompressor.Service.ProcessLock._unlinkWhileHeld
+  name: _unlinkWhileHeld
+  href: api/Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock__unlinkWhileHeld
+  commentId: F:Wolfgang.LogCompressor.Service.ProcessLock._unlinkWhileHeld
+  fullName: Wolfgang.LogCompressor.Service.ProcessLock._unlinkWhileHeld
+  nameWithType: ProcessLock._unlinkWhileHeld
+- uid: Wolfgang.LogCompressor.Service.ProcessLockFailure
+  name: ProcessLockFailure
+  href: api/Wolfgang.LogCompressor.Service.ProcessLockFailure.html
+  commentId: T:Wolfgang.LogCompressor.Service.ProcessLockFailure
+  fullName: Wolfgang.LogCompressor.Service.ProcessLockFailure
+  nameWithType: ProcessLockFailure
+- uid: Wolfgang.LogCompressor.Service.ProcessLockFailure.AlreadyHeld
+  name: AlreadyHeld
+  href: api/Wolfgang.LogCompressor.Service.ProcessLockFailure.html#Wolfgang_LogCompressor_Service_ProcessLockFailure_AlreadyHeld
+  commentId: F:Wolfgang.LogCompressor.Service.ProcessLockFailure.AlreadyHeld
+  fullName: Wolfgang.LogCompressor.Service.ProcessLockFailure.AlreadyHeld
+  nameWithType: ProcessLockFailure.AlreadyHeld
+- uid: Wolfgang.LogCompressor.Service.ProcessLockFailure.CannotCreate
+  name: CannotCreate
+  href: api/Wolfgang.LogCompressor.Service.ProcessLockFailure.html#Wolfgang_LogCompressor_Service_ProcessLockFailure_CannotCreate
+  commentId: F:Wolfgang.LogCompressor.Service.ProcessLockFailure.CannotCreate
+  fullName: Wolfgang.LogCompressor.Service.ProcessLockFailure.CannotCreate
+  nameWithType: ProcessLockFailure.CannotCreate
+- uid: Wolfgang.LogCompressor.Service.ProcessLockFailure.DirectoryNotFound
+  name: DirectoryNotFound
+  href: api/Wolfgang.LogCompressor.Service.ProcessLockFailure.html#Wolfgang_LogCompressor_Service_ProcessLockFailure_DirectoryNotFound
+  commentId: F:Wolfgang.LogCompressor.Service.ProcessLockFailure.DirectoryNotFound
+  fullName: Wolfgang.LogCompressor.Service.ProcessLockFailure.DirectoryNotFound
+  nameWithType: ProcessLockFailure.DirectoryNotFound
+- uid: Wolfgang.LogCompressor.Service.ProcessLockFailure.None
+  name: None
+  href: api/Wolfgang.LogCompressor.Service.ProcessLockFailure.html#Wolfgang_LogCompressor_Service_ProcessLockFailure_None
+  commentId: F:Wolfgang.LogCompressor.Service.ProcessLockFailure.None
+  fullName: Wolfgang.LogCompressor.Service.ProcessLockFailure.None
+  nameWithType: ProcessLockFailure.None
 - uid: Wolfgang.LogCompressor.Service.ReportService
   name: ReportService
   href: api/Wolfgang.LogCompressor.Service.ReportService.html
@@ -3692,12 +4878,19 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.ReportService.GenerateJson
   nameWithType: ReportService.GenerateJson
-- uid: Wolfgang.LogCompressor.Service.ReportService.JsonOptions
-  name: JsonOptions
-  href: api/Wolfgang.LogCompressor.Service.ReportService.html#Wolfgang_LogCompressor_Service_ReportService_JsonOptions
-  commentId: F:Wolfgang.LogCompressor.Service.ReportService.JsonOptions
-  fullName: Wolfgang.LogCompressor.Service.ReportService.JsonOptions
-  nameWithType: ReportService.JsonOptions
+- uid: Wolfgang.LogCompressor.Service.ReportService.WriteErrorMessage(System.Text.Json.Utf8JsonWriter,Wolfgang.LogCompressor.Model.CompressionResult)
+  name: WriteErrorMessage(Utf8JsonWriter, CompressionResult)
+  href: api/Wolfgang.LogCompressor.Service.ReportService.html#Wolfgang_LogCompressor_Service_ReportService_WriteErrorMessage_System_Text_Json_Utf8JsonWriter_Wolfgang_LogCompressor_Model_CompressionResult_
+  commentId: M:Wolfgang.LogCompressor.Service.ReportService.WriteErrorMessage(System.Text.Json.Utf8JsonWriter,Wolfgang.LogCompressor.Model.CompressionResult)
+  fullName: Wolfgang.LogCompressor.Service.ReportService.WriteErrorMessage(System.Text.Json.Utf8JsonWriter, Wolfgang.LogCompressor.Model.CompressionResult)
+  nameWithType: ReportService.WriteErrorMessage(Utf8JsonWriter, CompressionResult)
+- uid: Wolfgang.LogCompressor.Service.ReportService.WriteErrorMessage*
+  name: WriteErrorMessage
+  href: api/Wolfgang.LogCompressor.Service.ReportService.html#Wolfgang_LogCompressor_Service_ReportService_WriteErrorMessage_
+  commentId: Overload:Wolfgang.LogCompressor.Service.ReportService.WriteErrorMessage
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.ReportService.WriteErrorMessage
+  nameWithType: ReportService.WriteErrorMessage
 - uid: Wolfgang.LogCompressor.Service.ReportService.WriteReportAsync(System.Collections.Generic.IReadOnlyList{Wolfgang.LogCompressor.Model.CompressionResult},System.String,System.String,System.TimeSpan)
   name: WriteReportAsync(IReadOnlyList<CompressionResult>, string, string, TimeSpan)
   href: api/Wolfgang.LogCompressor.Service.ReportService.html#Wolfgang_LogCompressor_Service_ReportService_WriteReportAsync_System_Collections_Generic_IReadOnlyList_Wolfgang_LogCompressor_Model_CompressionResult__System_String_System_String_System_TimeSpan_
@@ -3757,15 +4950,15 @@ references:
   commentId: F:Wolfgang.LogCompressor.Service.RetentionService.ArchiveExtensions
   fullName: Wolfgang.LogCompressor.Service.RetentionService.ArchiveExtensions
   nameWithType: RetentionService.ArchiveExtensions
-- uid: Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives(System.String,System.Int32)
-  name: DeleteOldArchives(string, int)
-  href: api/Wolfgang.LogCompressor.Service.RetentionService.html#Wolfgang_LogCompressor_Service_RetentionService_DeleteOldArchives_System_String_System_Int32_
-  commentId: M:Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives(System.String,System.Int32)
-  name.vb: DeleteOldArchives(String, Integer)
-  fullName: Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives(string, int)
-  fullName.vb: Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives(String, Integer)
-  nameWithType: RetentionService.DeleteOldArchives(string, int)
-  nameWithType.vb: RetentionService.DeleteOldArchives(String, Integer)
+- uid: Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives(System.String,System.Int32,System.IO.SearchOption,System.String)
+  name: DeleteOldArchives(string, int, SearchOption, string?)
+  href: api/Wolfgang.LogCompressor.Service.RetentionService.html#Wolfgang_LogCompressor_Service_RetentionService_DeleteOldArchives_System_String_System_Int32_System_IO_SearchOption_System_String_
+  commentId: M:Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives(System.String,System.Int32,System.IO.SearchOption,System.String)
+  name.vb: DeleteOldArchives(String, Integer, SearchOption, String)
+  fullName: Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives(string, int, System.IO.SearchOption, string?)
+  fullName.vb: Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives(String, Integer, System.IO.SearchOption, String)
+  nameWithType: RetentionService.DeleteOldArchives(string, int, SearchOption, string?)
+  nameWithType.vb: RetentionService.DeleteOldArchives(String, Integer, SearchOption, String)
 - uid: Wolfgang.LogCompressor.Service.RetentionService.DeleteOldArchives*
   name: DeleteOldArchives
   href: api/Wolfgang.LogCompressor.Service.RetentionService.html#Wolfgang_LogCompressor_Service_RetentionService_DeleteOldArchives_
@@ -3789,6 +4982,34 @@ references:
   isSpec: "True"
   fullName: Wolfgang.LogCompressor.Service.RetentionService.IsArchiveFile
   nameWithType: RetentionService.IsArchiveFile
+- uid: Wolfgang.LogCompressor.Service.RetentionService.IsRetentionCandidate(System.String,System.String)
+  name: IsRetentionCandidate(string, string?)
+  href: api/Wolfgang.LogCompressor.Service.RetentionService.html#Wolfgang_LogCompressor_Service_RetentionService_IsRetentionCandidate_System_String_System_String_
+  commentId: M:Wolfgang.LogCompressor.Service.RetentionService.IsRetentionCandidate(System.String,System.String)
+  name.vb: IsRetentionCandidate(String, String)
+  fullName: Wolfgang.LogCompressor.Service.RetentionService.IsRetentionCandidate(string, string?)
+  fullName.vb: Wolfgang.LogCompressor.Service.RetentionService.IsRetentionCandidate(String, String)
+  nameWithType: RetentionService.IsRetentionCandidate(string, string?)
+  nameWithType.vb: RetentionService.IsRetentionCandidate(String, String)
+- uid: Wolfgang.LogCompressor.Service.RetentionService.IsRetentionCandidate*
+  name: IsRetentionCandidate
+  href: api/Wolfgang.LogCompressor.Service.RetentionService.html#Wolfgang_LogCompressor_Service_RetentionService_IsRetentionCandidate_
+  commentId: Overload:Wolfgang.LogCompressor.Service.RetentionService.IsRetentionCandidate
+  isSpec: "True"
+  fullName: Wolfgang.LogCompressor.Service.RetentionService.IsRetentionCandidate
+  nameWithType: RetentionService.IsRetentionCandidate
+- uid: Wolfgang.LogCompressor.Service.RetentionService.LogcArchiveName
+  name: LogcArchiveName
+  href: api/Wolfgang.LogCompressor.Service.RetentionService.html#Wolfgang_LogCompressor_Service_RetentionService_LogcArchiveName
+  commentId: F:Wolfgang.LogCompressor.Service.RetentionService.LogcArchiveName
+  fullName: Wolfgang.LogCompressor.Service.RetentionService.LogcArchiveName
+  nameWithType: RetentionService.LogcArchiveName
+- uid: Wolfgang.LogCompressor.Service.RetentionService.LogcArchiveTail
+  name: LogcArchiveTail
+  href: api/Wolfgang.LogCompressor.Service.RetentionService.html#Wolfgang_LogCompressor_Service_RetentionService_LogcArchiveTail
+  commentId: F:Wolfgang.LogCompressor.Service.RetentionService.LogcArchiveTail
+  fullName: Wolfgang.LogCompressor.Service.RetentionService.LogcArchiveTail
+  nameWithType: RetentionService.LogcArchiveTail
 - uid: Wolfgang.LogCompressor.Service.RetentionService._fileSystem
   name: _fileSystem
   href: api/Wolfgang.LogCompressor.Service.RetentionService.html#Wolfgang_LogCompressor_Service_RetentionService__fileSystem

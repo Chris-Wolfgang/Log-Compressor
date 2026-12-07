@@ -87,6 +87,14 @@ checking format-level completeness.</p>
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Wolfgang.LogCompressor.Service.ArchiveWorkFile.html">ArchiveWorkFile</a></dt>
+      <dd><p>Names for the in-progress and failed copies of an archive. An archive is written under
+<a class="xref" href="Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_PartialSuffix">PartialSuffix</a> and moved to its final name only after it has been written and,
+when requested, verified, so a final-named archive is always a finished one. An archive that
+fails verification is kept under <a class="xref" href="Wolfgang.LogCompressor.Service.ArchiveWorkFile.html#Wolfgang_LogCompressor_Service_ArchiveWorkFile_FailedSuffix">FailedSuffix</a> for inspection.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Wolfgang.LogCompressor.Service.BundleService.html">BundleService</a></dt>
       <dd><p>Bundles all matching files into a single compressed archive.</p>
 </dd>
@@ -119,6 +127,19 @@ tar bundles alike.</p>
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html">GZipTrailerCheckingStream</a></dt>
+      <dd><p>A read-only gzip decompression stream that checks the gzip trailer (CRC-32 and ISIZE) of the
+archive when the decompressed data ends, and throws <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.invaliddataexception">InvalidDataException</a> on a
+mismatch.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Wolfgang.LogCompressor.Service.HashingReadStream.html">HashingReadStream</a></dt>
+      <dd><p>A read-only pass-through stream that feeds every byte read into a CRC-32 and counts them, so a
+consumer (the tar walk) and the integrity check can share one read of the data.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Wolfgang.LogCompressor.Service.ProcessLock.html">ProcessLock</a></dt>
       <dd><p>Provides single-instance locking for a directory using a lock file.</p>
 </dd>
@@ -139,6 +160,11 @@ Enums
     <dl class="jumplist">
       <dt><a class="xref" href="Wolfgang.LogCompressor.Service.DecompressService.ArchiveKind.html">DecompressService.ArchiveKind</a></dt>
       <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Wolfgang.LogCompressor.Service.ProcessLockFailure.html">ProcessLockFailure</a></dt>
+      <dd><p>Why <a class="xref" href="Wolfgang.LogCompressor.Service.ProcessLock.html#Wolfgang_LogCompressor_Service_ProcessLock_TryAcquire">TryAcquire()</a> could not take the lock.</p>
+</dd>
     </dl>
 
 

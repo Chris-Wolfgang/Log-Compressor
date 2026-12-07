@@ -16,7 +16,7 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/docfx_project/docs/introduction.md/#L1">
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/docfx_project/docs/introduction.md/#L1">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -78,8 +78,8 @@
 <p>A cross-platform .NET CLI (<code>logc</code>) for compressing log files, built for unattended scheduled jobs on servers. Point it at a log directory, optionally filter by age or date range, and it produces archives and removes the originals.</p>
 <h2 id="key-features">Key Features</h2>
 <ul>
-<li><strong>Two modes:</strong> <code>logc compress</code> (one archive per source file) and <code>logc bundle</code> (many files into a single archive)</li>
-<li><strong>Three formats:</strong> ZIP (default), GZip (<code>.tar.gz</code>), and Brotli (<code>.tar.br</code>)</li>
+<li><strong>Four commands:</strong> <code>logc compress</code> (one archive per source file), <code>logc bundle</code> (many files into a single archive), <code>logc decompress</code> (extract logc archives) and <code>logc init</code> (starter configuration files)</li>
+<li><strong>Five formats:</strong> ZIP (default), GZip, Brotli, Zstandard and LZ4 (<code>.gz</code> / <code>.br</code> / <code>.zst</code> / <code>.lz4</code> for single files; <code>.tar.*</code> bundles, <code>.zip</code> for ZIP)</li>
 <li><strong>Filtering:</strong> recurse subdirectories, <code>--older-than &lt;days&gt;</code>, or an explicit <code>--min-datetime</code> / <code>--max-datetime</code> range</li>
 <li><strong>Safe by default:</strong> the original is deleted only after its archive is written successfully</li>
 <li><strong>Self-contained:</strong> ships as a single-file executable — no .NET runtime needed on the target server</li>
@@ -97,7 +97,7 @@
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.4.3/docfx_project/docs/introduction.md/#L1" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Chris-Wolfgang/Log-Compressor/blob/v0.5.0/docfx_project/docs/introduction.md/#L1" class="edit-link">Edit this page</a>
         </div>
 
         <div class="next-article d-print-none border-top" id="nextArticle"></div>

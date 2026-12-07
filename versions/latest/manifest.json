@@ -12,34 +12,6 @@
       }
     },
     {
-      "type": "ManagedReference",
-      "source_relative_path": "api/McMaster.Extensions.CommandLineUtils.GenerateMetadataAttribute.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/McMaster.Extensions.CommandLineUtils.GenerateMetadataAttribute.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "McMaster.Extensions.CommandLineUtils.GenerateMetadataAttribute",
-      "Summary": "<p sourcefile=\"api/McMaster.Extensions.CommandLineUtils.GenerateMetadataAttribute.yml\" sourcestartlinenumber=\"1\">Marker attribute to indicate that source generation should create\nan ICommandMetadataProvider for this command. This attribute is optional\nwhen the CommandLineUtils.Generators package is referenced - all [Command]\nclasses will automatically get generated providers.</p>\n"
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/McMaster.Extensions.CommandLineUtils.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/McMaster.Extensions.CommandLineUtils.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "McMaster.Extensions.CommandLineUtils",
-      "Summary": null
-    },
-    {
       "type": "Conceptual",
       "source_relative_path": "api/README.md",
       "output": {
@@ -219,6 +191,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.LogCompressor.Command.LockFailureConsole.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.LogCompressor.Command.LockFailureConsole.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.LogCompressor.Command.LockFailureConsole",
+      "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Command.LockFailureConsole.yml\" sourcestartlinenumber=\"1\">Reports a failed <xref href=\"Wolfgang.LogCompressor.Service.ProcessLock.TryAcquire\" data-throw-if-not-resolved=\"false\"></xref> on the console with the exit code that\nmatches its cause, so only a lock held by another instance exits with\n<xref href=\"Wolfgang.LogCompressor.ExitCode.AlreadyRunning\" data-throw-if-not-resolved=\"false\"></xref> (#447).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.LogCompressor.Command.RunOptionValidation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.LogCompressor.Command.RunOptionValidation.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.LogCompressor.Command.RunOptionValidation",
+      "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Command.RunOptionValidation.yml\" sourcestartlinenumber=\"1\">Validation of the options every run command shares (<code>compress</code>, <code>bundle</code> and\n<code>decompress</code>): <code>--on-error</code>, <code>--report</code> and <code>--report-path</code>. One\nimplementation, so the three commands accept the same values (case-insensitively) and print\nthe same errors.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Wolfgang.LogCompressor.Command.SharedOptions.yml",
       "output": {
         ".html": {
@@ -328,6 +328,48 @@
       "IsMRef": true,
       "Title": "Wolfgang.LogCompressor.Framework.LoggingOptions",
       "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Framework.LoggingOptions.yml\" sourcestartlinenumber=\"1\">Strongly-typed logging configuration bound from the <code>Logging</code> section of\n<code>AppSettings.json</code>. Replaces the reflection-based\n<code>Serilog.Settings.Configuration</code> schema so the binding is performed by the\nsource-generated configuration binder (trim- and single-file-safe).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.LogCompressor.Framework.LoggingOptionsBinder",
+      "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.yml\" sourcestartlinenumber=\"1\">Binds the <code>Logging</code> configuration section to <xref href=\"Wolfgang.LogCompressor.Framework.LoggingOptions\" data-throw-if-not-resolved=\"false\"></xref> by hand.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.LogCompressor.Framework.ResponseFileSanitizer",
+      "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.yml\" sourcestartlinenumber=\"1\">Rewrites <code><xref href=\"file\" data-throw-if-not-resolved=\"False\" data-raw-source=\"@file\" sourcefile=\"api/Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.yml\" sourcestartlinenumber=\"1\"></xref></code> response-file arguments whose files hold lines that McMaster's\nline-separated mode would turn into bogus arguments.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.LogCompressor.Framework.SanitizedArguments.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.LogCompressor.Framework.SanitizedArguments.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.LogCompressor.Framework.SanitizedArguments",
+      "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Framework.SanitizedArguments.yml\" sourcestartlinenumber=\"1\">The arguments produced by <xref href=\"Wolfgang.LogCompressor.Framework.ResponseFileSanitizer\" data-throw-if-not-resolved=\"false\"></xref>, plus the temporary files behind them.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -496,6 +538,20 @@
       "IsMRef": true,
       "Title": "Wolfgang.LogCompressor.Service.ArchiveVerifier",
       "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Service.ArchiveVerifier.yml\" sourcestartlinenumber=\"1\">Verifies compressed archive integrity by reading the archive contents and\nchecking format-level completeness.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.LogCompressor.Service.ArchiveWorkFile",
+      "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Service.ArchiveWorkFile.yml\" sourcestartlinenumber=\"1\">Names for the in-progress and failed copies of an archive. An archive is written under\n<xref href=\"Wolfgang.LogCompressor.Service.ArchiveWorkFile.PartialSuffix\" data-throw-if-not-resolved=\"false\"></xref> and moved to its final name only after it has been written and,\nwhen requested, verified, so a final-named archive is always a finished one. An archive that\nfails verification is kept under <xref href=\"Wolfgang.LogCompressor.Service.ArchiveWorkFile.FailedSuffix\" data-throw-if-not-resolved=\"false\"></xref> for inspection.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -695,6 +751,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream",
+      "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Service.GZipTrailerCheckingStream.yml\" sourcestartlinenumber=\"1\">A read-only gzip decompression stream that checks the gzip trailer (CRC-32 and ISIZE) of the\narchive when the decompressed data ends, and throws <xref href=\"System.IO.InvalidDataException\" data-throw-if-not-resolved=\"false\"></xref> on a\nmismatch.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.LogCompressor.Service.HashingReadStream.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.LogCompressor.Service.HashingReadStream.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.LogCompressor.Service.HashingReadStream",
+      "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Service.HashingReadStream.yml\" sourcestartlinenumber=\"1\">A read-only pass-through stream that feeds every byte read into a CRC-32 and counts them, so a\nconsumer (the tar walk) and the integrity check can share one read of the data.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Wolfgang.LogCompressor.Service.ProcessLock.yml",
       "output": {
         ".html": {
@@ -706,6 +790,20 @@
       "IsMRef": true,
       "Title": "Wolfgang.LogCompressor.Service.ProcessLock",
       "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Service.ProcessLock.yml\" sourcestartlinenumber=\"1\">Provides single-instance locking for a directory using a lock file.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.LogCompressor.Service.ProcessLockFailure.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.LogCompressor.Service.ProcessLockFailure.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.LogCompressor.Service.ProcessLockFailure",
+      "Summary": "<p sourcefile=\"api/Wolfgang.LogCompressor.Service.ProcessLockFailure.yml\" sourcestartlinenumber=\"1\">Why <xref href=\"Wolfgang.LogCompressor.Service.ProcessLock.TryAcquire\" data-throw-if-not-resolved=\"false\"></xref> could not take the lock.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -880,6 +978,16 @@
       "version": ""
     },
     {
+      "type": "Resource",
+      "source_relative_path": "public/version-picker.js",
+      "output": {
+        "resource": {
+          "relative_path": "public/version-picker.js"
+        }
+      },
+      "version": ""
+    },
+    {
       "type": "Toc",
       "source_relative_path": "toc.yml",
       "output": {
@@ -888,6 +996,16 @@
         },
         ".json": {
           "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "versions.json",
+      "output": {
+        "resource": {
+          "relative_path": "versions.json"
         }
       },
       "version": ""

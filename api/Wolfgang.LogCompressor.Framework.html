@@ -103,6 +103,22 @@ source-generated configuration binder (trim- and single-file-safe).</p>
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Wolfgang.LogCompressor.Framework.LoggingOptionsBinder.html">LoggingOptionsBinder</a></dt>
+      <dd><p>Binds the <code>Logging</code> configuration section to <a class="xref" href="Wolfgang.LogCompressor.Framework.LoggingOptions.html">LoggingOptions</a> by hand.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.html">ResponseFileSanitizer</a></dt>
+      <dd><p>Rewrites <code>@file</code> response-file arguments whose files hold lines that McMaster's
+line-separated mode would turn into bogus arguments.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Wolfgang.LogCompressor.Framework.SanitizedArguments.html">SanitizedArguments</a></dt>
+      <dd><p>The arguments produced by <a class="xref" href="Wolfgang.LogCompressor.Framework.ResponseFileSanitizer.html">ResponseFileSanitizer</a>, plus the temporary files behind them.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Wolfgang.LogCompressor.Framework.SerilogConfigurator.html">SerilogConfigurator</a></dt>
       <dd><p>Applies a strongly-typed <a class="xref" href="Wolfgang.LogCompressor.Framework.LoggingOptions.html">LoggingOptions</a> to a Serilog
 <span class="xref">Serilog.LoggerConfiguration</span> in code. This replaces

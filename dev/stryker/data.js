@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797142490262,
+  "lastUpdate": 1797747167437,
   "repoUrl": "https://github.com/Chris-Wolfgang/Log-Compressor",
   "entries": {
     "Mutation score": [
@@ -264,6 +264,33 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Chris-Wolfgang/Log-Compressor/commit/1b9ad7c998c44b2c0709393bafe532a4c9a67745"
         },
         "date": 1797142487312,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score (tests/Wolfgang.LogCompressor.Tests.Unit)",
+            "value": 99.39,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang",
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "fa5cc009e642e9e49577964d2fca36b8606dc47f",
+          "message": "docs(review): add the review flow map (#483)\n\nAreas, invariants and end-to-end flows that the thorough code review traces in this repo.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-16T03:50:48Z",
+          "url": "https://github.com/Chris-Wolfgang/Log-Compressor/commit/fa5cc009e642e9e49577964d2fca36b8606dc47f"
+        },
+        "date": 1797747164381,
         "tool": "customBiggerIsBetter",
         "benches": [
           {

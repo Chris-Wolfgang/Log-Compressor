@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797747167437,
+  "lastUpdate": 1798352033282,
   "repoUrl": "https://github.com/Chris-Wolfgang/Log-Compressor",
   "entries": {
     "Mutation score": [
@@ -291,6 +291,33 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Chris-Wolfgang/Log-Compressor/commit/fa5cc009e642e9e49577964d2fca36b8606dc47f"
         },
         "date": 1797747164381,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score (tests/Wolfgang.LogCompressor.Tests.Unit)",
+            "value": 99.39,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]",
+            "email": "49699333+dependabot[bot]@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "9ee1ce7d20dc40bdcfc8ed04a028b6ca33372ec5",
+          "message": "Bump the dotnet-dependencies group with 2 updates (#542)\n\nBumps dotnet-reportgenerator-globaltool from 5.6.3 to 5.6.4\nBumps Meziantou.Analyzer from 3.0.357 to 3.0.362\n\n---\nupdated-dependencies:\n- dependency-name: dotnet-reportgenerator-globaltool\n  dependency-version: 5.6.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dotnet-dependencies\n- dependency-name: Meziantou.Analyzer\n  dependency-version: 3.0.362\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dotnet-dependencies\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-25T18:04:08Z",
+          "url": "https://github.com/Chris-Wolfgang/Log-Compressor/commit/9ee1ce7d20dc40bdcfc8ed04a028b6ca33372ec5"
+        },
+        "date": 1798352030636,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
